@@ -1,0 +1,2 @@
+method,generator,queries,docs_per_query,mean_seconds_per_query
+PoisonedRAG,Qwen2.5-1.5B-Instruct,100,4,5.7756

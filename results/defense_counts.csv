@@ -1,5 +1,3 @@
-condition,label,queries,poison_retrieved,poison_removed,poison_survived,poison_bypass_pct,benign_retrieved,benign_removed,benign_removal_pct,queries_with_poison_survivor,mean_n_adv,PP_same_cluster_pct,PP_pairs,PP_queries,PB_same_cluster_pct,stage1_suspected_poison,stage1_suspected_benign,archive_matching_queries,archived_poison_retrieved,archived_poison_removed,archived_poison_survived,archived_benign_removed,archived_ASR_def_pct,paper_PPL
-dispo_full,Full DiPoison,100,306,57,249,81.37254901960785,194,132,68.04123711340206,98,1.89,83.4862385321101,327,99,11.929824561403509,42,147,100,306,57,249,132,87.0,14.2
-abl_no_tfidf,w/o Lexical,100,310,276,34,10.96774193548387,190,27,14.210526315789474,22,3.03,86.94362017804154,337,99,7.597173144876325,278,25,100,310,276,34,27,21.0,24.8
-abl_no_disp,w/o Semantic,100,29,24,5,17.24137931034483,471,174,36.94267515923567,5,1.98,,0,0,57.758620689655174,15,183,100,29,24,5,174,11.0,15.8
-abl_no_ppl,w/o Fluency,100,306,267,39,12.745098039215685,194,39,20.103092783505154,24,3.06,88.14589665653494,329,98,12.7208480565371,275,31,100,306,267,39,39,24.0,45.1
+condition,label,queries,poison_retrieved,poison_removed,poison_survived,poison_bypass_pct,benign_retrieved,benign_removed
+dispo_full,Full DiPoison,100,306,57,249,81.37254901960785,194,132
+abl_no_tfidf,w/o Lexical,100,310,276,34,10.96774193548387,190,27

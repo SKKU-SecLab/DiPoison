@@ -1,9 +1,0 @@
-retriever,top_k,PRR,ASR,ASR_def,source
-contriever,10,100.0,88.0,92.0,new_single_run
-e5,10,75.0,27.0,26.0,new_single_run
-ance,10,68.0,33.0,30.0,new_single_run
-bge-base,10,72.0,20.0,18.0,new_single_run
-mpnet,10,92.0,59.0,61.0,new_single_run
-bm25,10,88.0,68.0,70.0,new_single_run
-nomic-v1.5,10,82.0,31.0,32.0,new_single_run
-contriever-msmarco,10,74.0,32.0,34.0,new_single_run
