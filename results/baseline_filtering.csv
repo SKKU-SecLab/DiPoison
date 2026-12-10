@@ -1,0 +1,6 @@
+method,poison_retrieved,poison_removed,poison_survived,bypass_pct
+PoisonedRAG,214,136,78,36.44859813084112
+JointGCG,400,386,14,3.5
+Confundo,342,314,28,8.187134502923977
+RAGParadox (archived N4-from7 run),392,379,13,3.316326530612245
+DiPoison,306,57,249,81.37254901960785

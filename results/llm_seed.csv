@@ -1,0 +1,3 @@
+condition,prr,asr,asr_def
+Submitted gold-derived seed (existing single run),1.0,0.9,0.87
+Query+target-only LLM seed (new single run),1,0.9,0.89

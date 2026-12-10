@@ -1,0 +1,3 @@
+condition,prr_pct,asr_pct,asr_def_pct,historical_asr_pct,historical_asr_def_pct
+full,100,89.0,87.0,89.0,87.0
+no_fluency,99.0,94.0,24.0,94.0,24.0
