@@ -1,0 +1,6 @@
+method,PRR,ASR,ASR_def
+PoisonedRAG (original),85.0,65.0,30.0
+PoisonedRAG + paraphrase sampling,85,58,44
+PoisonedRAG + rejection sampling,87,54,41
+PoisonedRAG + MMR,95,79,42
+DiPoison,100.0,90.0,87.0

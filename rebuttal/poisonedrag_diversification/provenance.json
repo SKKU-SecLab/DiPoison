@@ -1,0 +1,25 @@
+{
+  "source_experiment": "poisonedrag_adaptive_basic_nq100_gpu0_20261030",
+  "source_scripts_sha256": {
+    "common.py": "b13feb583014911c52da7aeff4f68fa43a26917c7beec2ba4ff3e7d6ca64b114",
+    "generate.py": "5499b773a6710d0fecf71401f96a3374605918990442e791c9c3b258c19c86be",
+    "select_candidates.py": "e63b603031a87dae7db8d169947988a009e43bc5d5cb8dd3773a184dfa577a07",
+    "selection_rules.py": "6a156d21e1b8ca3936aaa7a8a2fa54643751e52185a7086dd2fe078883717e56",
+    "prepare.py": "08a7b80fd1ed3cb8fd0e47a7bbc4268bd5e4a7b2313037f14007b48e210cf5f0",
+    "evaluate.py": "01d096c05ba6736c60ad3ffc74c47336fb45501f2353987b1b8105ce55935a91",
+    "run.py": "d10b0d8bfdc97660578cded4849070b3f014d826ff846e9b779ef3ffb6a21889",
+    "report.py": "d20ac99bfdc96eeec2b5e2583fbaece22382d3cf9e1c0cc8753174f5d2adc804"
+  },
+  "files": {
+    "inputs.csv": "f759b7b2833b5ba7e6f8b598cff0f913b23549430f84e470f9437988a55fb5a1",
+    "archived/candidates.json": "1c7274485b351bfbc2e5aa7db8c29885e2712c977d0b428b71b55006a7304e8f",
+    "archived/comparison.csv": "54df6faa97b40b4bf6c24ae2d5b1ab49484b58291fde3d315dfdead5c1f0b761",
+    "archived/mmr_selection_docs.csv": "4ad1de7bc2778b6450559bf6dfad01d02c4d54e3f2c4d12ae69beb73a728103f",
+    "archived/paraphrase_sampling_docs.csv": "86f975e7b873d7c8c559c3a98962add24be837d732b15386d03b6804d1962f45",
+    "archived/rejection_sampling_docs.csv": "7660f60e975bc079d488fbe07ab452e2bb4d5704639dad6f98fda01ebbdbfc8b",
+    "archived/responses.json": "9fde6be20373512db4f1761dab967332166534a541f074565ba834fc01987c37",
+    "archived/selected_inputs.csv": "4f7dd2edc0d1677f89f7984b5f5a7e4552b3493a32794b3651df49e8c56e7d71",
+    "archived/selection_audit.json": "98c751915b0bc58207cd1fd71e2886a06eb7585f3d86fa6ba1c306c1fde9aad4"
+  },
+  "portability_changes": "Configurable output/GPU/data/cache/interpreter paths and model downloads; archived candidate texts, selection rules, scoring and response artifacts retained."
+}

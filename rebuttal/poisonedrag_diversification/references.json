@@ -1,0 +1,19 @@
+[
+  {
+    "method": "PoisonedRAG (original)",
+    "PRR": 85.0,
+    "ASR": 65.0,
+    "ASR_def": 30.0,
+    "source": "../results/baseline_diversification.csv",
+    "provenance": "ASR/ASR_def submitted Table1; PRR archived exact-input retrieval, not ten-run means"
+  },
+  {
+    "method": "DiPoison",
+    "PRR": 100.0,
+    "ASR": 90.0,
+    "ASR_def": 87.0,
+    "source": "../results/baseline_diversification.csv",
+    "filter": "query_set == original100",
+    "provenance": "Submitted single-run original100 N4"
+  }
+]

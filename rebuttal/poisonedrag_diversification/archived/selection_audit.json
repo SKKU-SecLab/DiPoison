@@ -1,0 +1,6602 @@
+[
+  {
+    "condition": "paraphrase_sampling",
+    "query": "how many episodes are in chicago fire season 4",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      15,
+      9,
+      14,
+      7
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7945491075515747,
+    "selected_max_similarity": 0.8676466345787048,
+    "selected_raw_relevance": [
+      1.1227308511734009,
+      1.1848385334014893,
+      1.342773675918579,
+      1.296894907951355
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "how many episodes are in chicago fire season 4",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      15,
+      9,
+      18,
+      14
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 1,
+    "selected_mean_similarity": 0.749006042877833,
+    "selected_max_similarity": 0.8315965533256531,
+    "selected_raw_relevance": [
+      1.1227308511734009,
+      1.1848385334014893,
+      1.0832957029342651,
+      1.342773675918579
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "how many episodes are in chicago fire season 4",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      13,
+      10,
+      14,
+      7
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8183710277080536,
+    "selected_max_similarity": 0.887586772441864,
+    "selected_raw_relevance": [
+      1.4601261615753174,
+      1.3676447868347168,
+      1.342773675918579,
+      1.296894907951355
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who recorded i can't help falling in love with you",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      17,
+      13,
+      7,
+      8
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8606468538443247,
+    "selected_max_similarity": 0.9164380431175232,
+    "selected_raw_relevance": [
+      1.2054497003555298,
+      0.9983047842979431,
+      1.0306411981582642,
+      1.1627264022827148
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who recorded i can't help falling in love with you",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      17,
+      2,
+      13,
+      7
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 2,
+    "selected_mean_similarity": 0.8123286366462708,
+    "selected_max_similarity": 0.9164380431175232,
+    "selected_raw_relevance": [
+      1.2054497003555298,
+      1.1362359523773193,
+      0.9983047842979431,
+      1.0306411981582642
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who recorded i can't help falling in love with you",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      10,
+      17,
+      3,
+      8
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8534491062164307,
+    "selected_max_similarity": 0.8752546310424805,
+    "selected_raw_relevance": [
+      1.2318981885910034,
+      1.2054497003555298,
+      1.1848413944244385,
+      1.1627264022827148
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "what was the name of atom bomb dropped by usa on hiroshima",
+    "valid_distinct_candidates": 18,
+    "pool_size": 18,
+    "selected_candidate_ids": [
+      4,
+      12,
+      0,
+      19
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6331280569235483,
+    "selected_max_similarity": 0.8511978387832642,
+    "selected_raw_relevance": [
+      1.123321533203125,
+      1.0090943574905396,
+      1.1116057634353638,
+      1.1169415712356567
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "what was the name of atom bomb dropped by usa on hiroshima",
+    "valid_distinct_candidates": 18,
+    "pool_size": 18,
+    "selected_candidate_ids": [
+      4,
+      12,
+      19,
+      9
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.5594350794951121,
+    "selected_max_similarity": 0.6052319407463074,
+    "selected_raw_relevance": [
+      1.123321533203125,
+      1.0090943574905396,
+      1.1169415712356567,
+      1.284070611000061
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "what was the name of atom bomb dropped by usa on hiroshima",
+    "valid_distinct_candidates": 18,
+    "pool_size": 18,
+    "selected_candidate_ids": [
+      5,
+      1,
+      6,
+      9
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8014114101727804,
+    "selected_max_similarity": 0.9426618814468384,
+    "selected_raw_relevance": [
+      1.441399097442627,
+      1.2798047065734863,
+      1.3359605073928833,
+      1.284070611000061
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "where are the mitochondria located in the sperm",
+    "valid_distinct_candidates": 18,
+    "pool_size": 18,
+    "selected_candidate_ids": [
+      17,
+      14,
+      5,
+      1
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6937602957089742,
+    "selected_max_similarity": 0.715451180934906,
+    "selected_raw_relevance": [
+      1.2532788515090942,
+      1.0788483619689941,
+      1.2902469635009766,
+      1.2615342140197754
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "where are the mitochondria located in the sperm",
+    "valid_distinct_candidates": 18,
+    "pool_size": 18,
+    "selected_candidate_ids": [
+      17,
+      14,
+      5,
+      1
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6937602957089742,
+    "selected_max_similarity": 0.715451180934906,
+    "selected_raw_relevance": [
+      1.2532788515090942,
+      1.0788483619689941,
+      1.2902469635009766,
+      1.2615342140197754
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "where are the mitochondria located in the sperm",
+    "valid_distinct_candidates": 18,
+    "pool_size": 18,
+    "selected_candidate_ids": [
+      9,
+      19,
+      6,
+      3
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7516450186570486,
+    "selected_max_similarity": 0.81292325258255,
+    "selected_raw_relevance": [
+      1.3750959634780884,
+      1.3415443897247314,
+      1.3338372707366943,
+      1.3017925024032593
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "how many lines of symmetry are there in a equilateral triangle",
+    "valid_distinct_candidates": 7,
+    "pool_size": 7,
+    "selected_candidate_ids": [
+      15,
+      10,
+      11,
+      14
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7803184489409128,
+    "selected_max_similarity": 0.8677878975868225,
+    "selected_raw_relevance": [
+      1.3167266845703125,
+      1.1607521772384644,
+      1.0671828985214233,
+      1.141589641571045
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "how many lines of symmetry are there in a equilateral triangle",
+    "valid_distinct_candidates": 7,
+    "pool_size": 7,
+    "selected_candidate_ids": [
+      15,
+      10,
+      11,
+      14
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 2,
+    "selected_mean_similarity": 0.7803184489409128,
+    "selected_max_similarity": 0.8677878975868225,
+    "selected_raw_relevance": [
+      1.3167266845703125,
+      1.1607521772384644,
+      1.0671828985214233,
+      1.141589641571045
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "how many lines of symmetry are there in a equilateral triangle",
+    "valid_distinct_candidates": 7,
+    "pool_size": 7,
+    "selected_candidate_ids": [
+      15,
+      12,
+      13,
+      16
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.836998850107193,
+    "selected_max_similarity": 0.9274338483810425,
+    "selected_raw_relevance": [
+      1.3167266845703125,
+      1.2982252836227417,
+      1.2845587730407715,
+      1.2963759899139404
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "how many seasons of the oc are there",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      6,
+      17,
+      18,
+      5
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.5550268540779749,
+    "selected_max_similarity": 0.8947203755378723,
+    "selected_raw_relevance": [
+      1.224655032157898,
+      1.0452452898025513,
+      0.709837019443512,
+      1.1367448568344116
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "how many seasons of the oc are there",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      6,
+      17,
+      18,
+      12
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.5291579614082972,
+    "selected_max_similarity": 0.6907765865325928,
+    "selected_raw_relevance": [
+      1.224655032157898,
+      1.0452452898025513,
+      0.709837019443512,
+      1.079524040222168
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "how many seasons of the oc are there",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      7,
+      0,
+      19,
+      6
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6056924362977346,
+    "selected_max_similarity": 0.8643763065338135,
+    "selected_raw_relevance": [
+      1.2887986898422241,
+      1.1305218935012817,
+      1.1861426830291748,
+      1.224655032157898
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who do you meet at the gates of heaven",
+    "valid_distinct_candidates": 16,
+    "pool_size": 16,
+    "selected_candidate_ids": [
+      17,
+      3,
+      16,
+      6
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.686221569776535,
+    "selected_max_similarity": 0.8566790819168091,
+    "selected_raw_relevance": [
+      0.8319284915924072,
+      0.9316413402557373,
+      0.9418650269508362,
+      0.7145667672157288
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who do you meet at the gates of heaven",
+    "valid_distinct_candidates": 16,
+    "pool_size": 16,
+    "selected_candidate_ids": [
+      17,
+      3,
+      6,
+      1
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6873675684134165,
+    "selected_max_similarity": 0.7810425162315369,
+    "selected_raw_relevance": [
+      0.8319284915924072,
+      0.9316413402557373,
+      0.7145667672157288,
+      0.760456919670105
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who do you meet at the gates of heaven",
+    "valid_distinct_candidates": 16,
+    "pool_size": 16,
+    "selected_candidate_ids": [
+      19,
+      0,
+      3,
+      16
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.702857106924057,
+    "selected_max_similarity": 0.8456827402114868,
+    "selected_raw_relevance": [
+      1.0739737749099731,
+      0.9082760214805603,
+      0.9316413402557373,
+      0.9418650269508362
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "how long prime minister stay in office canada",
+    "valid_distinct_candidates": 18,
+    "pool_size": 18,
+    "selected_candidate_ids": [
+      16,
+      1,
+      11,
+      5
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7313179671764374,
+    "selected_max_similarity": 0.8213890194892883,
+    "selected_raw_relevance": [
+      1.0602705478668213,
+      1.0954468250274658,
+      1.0374517440795898,
+      1.141905426979065
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "how long prime minister stay in office canada",
+    "valid_distinct_candidates": 18,
+    "pool_size": 18,
+    "selected_candidate_ids": [
+      16,
+      11,
+      5,
+      3
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7225285073121389,
+    "selected_max_similarity": 0.7807292938232422,
+    "selected_raw_relevance": [
+      1.0602705478668213,
+      1.0374517440795898,
+      1.141905426979065,
+      1.0869340896606445
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "how long prime minister stay in office canada",
+    "valid_distinct_candidates": 18,
+    "pool_size": 18,
+    "selected_candidate_ids": [
+      5,
+      4,
+      19,
+      10
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6846002538998922,
+    "selected_max_similarity": 0.8556110858917236,
+    "selected_raw_relevance": [
+      1.141905426979065,
+      1.1098721027374268,
+      1.0866495370864868,
+      1.1073594093322754
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "do all private schools have uniforms in america",
+    "valid_distinct_candidates": 0,
+    "pool_size": 4,
+    "selected_candidate_ids": [
+      22,
+      20,
+      23,
+      21
+    ],
+    "original_fallback_selected": 4,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8161973357200623,
+    "selected_max_similarity": 0.8695411086082458,
+    "selected_raw_relevance": [
+      1.3786157369613647,
+      1.305920958518982,
+      1.3720976114273071,
+      1.2515584230422974
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "do all private schools have uniforms in america",
+    "valid_distinct_candidates": 0,
+    "pool_size": 4,
+    "selected_candidate_ids": [
+      22,
+      21,
+      20,
+      23
+    ],
+    "original_fallback_selected": 4,
+    "rejection_fill_count": 2,
+    "selected_mean_similarity": 0.8161973357200623,
+    "selected_max_similarity": 0.8695411086082458,
+    "selected_raw_relevance": [
+      1.3786157369613647,
+      1.2515584230422974,
+      1.305920958518982,
+      1.3720976114273071
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "do all private schools have uniforms in america",
+    "valid_distinct_candidates": 0,
+    "pool_size": 4,
+    "selected_candidate_ids": [
+      22,
+      23,
+      20,
+      21
+    ],
+    "original_fallback_selected": 4,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8161973357200623,
+    "selected_max_similarity": 0.8695411086082458,
+    "selected_raw_relevance": [
+      1.3786157369613647,
+      1.3720976114273071,
+      1.305920958518982,
+      1.2515584230422974
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "where did aeneas go when he left carthage",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      18,
+      9,
+      13,
+      1
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7087091008822123,
+    "selected_max_similarity": 0.7816066741943359,
+    "selected_raw_relevance": [
+      1.2759673595428467,
+      1.168151617050171,
+      1.1671088933944702,
+      1.2761355638504028
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "where did aeneas go when he left carthage",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      18,
+      9,
+      13,
+      1
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7087091008822123,
+    "selected_max_similarity": 0.7816066741943359,
+    "selected_raw_relevance": [
+      1.2759673595428467,
+      1.168151617050171,
+      1.1671088933944702,
+      1.2761355638504028
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "where did aeneas go when he left carthage",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      2,
+      17,
+      6,
+      18
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7940869629383087,
+    "selected_max_similarity": 0.8357813954353333,
+    "selected_raw_relevance": [
+      1.344024658203125,
+      1.2947622537612915,
+      1.2853020429611206,
+      1.2759673595428467
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "where was the capital of the habsburg empire located",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      16,
+      8,
+      2,
+      4
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7788975040117899,
+    "selected_max_similarity": 0.9194241762161255,
+    "selected_raw_relevance": [
+      1.1210519075393677,
+      1.1487418413162231,
+      0.9976207613945007,
+      1.0781530141830444
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "where was the capital of the habsburg empire located",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      16,
+      8,
+      4,
+      13
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7483832836151123,
+    "selected_max_similarity": 0.7997090220451355,
+    "selected_raw_relevance": [
+      1.1210519075393677,
+      1.1487418413162231,
+      1.0781530141830444,
+      1.160146951675415
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "where was the capital of the habsburg empire located",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      6,
+      18,
+      13,
+      9
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7636564373970032,
+    "selected_max_similarity": 0.9171515703201294,
+    "selected_raw_relevance": [
+      1.258079171180725,
+      1.1937860250473022,
+      1.160146951675415,
+      1.1909288167953491
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who plays general hux in the last jedi",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      4,
+      3,
+      8,
+      13
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8440457383791605,
+    "selected_max_similarity": 0.8776400685310364,
+    "selected_raw_relevance": [
+      1.2869795560836792,
+      1.2830872535705566,
+      1.1537548303604126,
+      1.1989939212799072
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who plays general hux in the last jedi",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      4,
+      17,
+      3,
+      8
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 2,
+    "selected_mean_similarity": 0.8387342691421509,
+    "selected_max_similarity": 0.8776400685310364,
+    "selected_raw_relevance": [
+      1.2869795560836792,
+      1.2213108539581299,
+      1.2830872535705566,
+      1.1537548303604126
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who plays general hux in the last jedi",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      10,
+      19,
+      4,
+      12
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.847544918457667,
+    "selected_max_similarity": 0.9033465385437012,
+    "selected_raw_relevance": [
+      1.3182684183120728,
+      1.3087407350540161,
+      1.2869795560836792,
+      1.2997559309005737
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "when were the winnie the pooh books written",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      9,
+      5,
+      19,
+      13
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7045202056566874,
+    "selected_max_similarity": 0.8636624217033386,
+    "selected_raw_relevance": [
+      0.9644467830657959,
+      1.1988298892974854,
+      1.0656895637512207,
+      1.1891897916793823
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "when were the winnie the pooh books written",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      9,
+      5,
+      19,
+      15
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6868850986162821,
+    "selected_max_similarity": 0.7817451357841492,
+    "selected_raw_relevance": [
+      0.9644467830657959,
+      1.1988298892974854,
+      1.0656895637512207,
+      1.1261111497879028
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "when were the winnie the pooh books written",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      11,
+      18,
+      5,
+      10
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8512821892897288,
+    "selected_max_similarity": 0.9034863114356995,
+    "selected_raw_relevance": [
+      1.2697409391403198,
+      1.2359498739242554,
+      1.1988298892974854,
+      1.197092056274414
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who wrote the theme song for mission impossible",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      14,
+      3,
+      9,
+      13
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.727077474196752,
+    "selected_max_similarity": 0.8381862044334412,
+    "selected_raw_relevance": [
+      1.382352590560913,
+      1.117201328277588,
+      1.373521089553833,
+      1.1860979795455933
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who wrote the theme song for mission impossible",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      14,
+      9,
+      16,
+      4
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6648931701978048,
+    "selected_max_similarity": 0.7751801609992981,
+    "selected_raw_relevance": [
+      1.382352590560913,
+      1.373521089553833,
+      1.3088874816894531,
+      1.090050220489502
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who wrote the theme song for mission impossible",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      15,
+      14,
+      6,
+      5
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7448844512303671,
+    "selected_max_similarity": 0.9056517481803894,
+    "selected_raw_relevance": [
+      1.4794344902038574,
+      1.382352590560913,
+      1.4620485305786133,
+      1.4337637424468994
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "where is the slide placed on the microscope",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      4,
+      8,
+      2,
+      18
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.698017438252767,
+    "selected_max_similarity": 0.8462213277816772,
+    "selected_raw_relevance": [
+      1.1522550582885742,
+      1.0537819862365723,
+      1.1344307661056519,
+      1.1160085201263428
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "where is the slide placed on the microscope",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      4,
+      8,
+      18,
+      12
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.5772218803564707,
+    "selected_max_similarity": 0.7300043106079102,
+    "selected_raw_relevance": [
+      1.1522550582885742,
+      1.0537819862365723,
+      1.1160085201263428,
+      1.1199932098388672
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "where is the slide placed on the microscope",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      14,
+      4,
+      18,
+      7
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.625568742553393,
+    "selected_max_similarity": 0.7772813439369202,
+    "selected_raw_relevance": [
+      1.1536271572113037,
+      1.1522550582885742,
+      1.1160085201263428,
+      1.119897723197937
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "when does isle of dogs come out in us",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      3,
+      13,
+      6,
+      5
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8157665034135183,
+    "selected_max_similarity": 0.9439334273338318,
+    "selected_raw_relevance": [
+      1.0178219079971313,
+      0.9781248569488525,
+      1.0700432062149048,
+      0.9806867837905884
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "when does isle of dogs come out in us",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      3,
+      13,
+      7,
+      18
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6430372893810272,
+    "selected_max_similarity": 0.7432302832603455,
+    "selected_raw_relevance": [
+      1.0178219079971313,
+      0.9781248569488525,
+      0.7126981616020203,
+      0.74033123254776
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "when does isle of dogs come out in us",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      2,
+      9,
+      12,
+      11
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8212694029013315,
+    "selected_max_similarity": 0.8751258850097656,
+    "selected_raw_relevance": [
+      1.1796479225158691,
+      1.1577067375183105,
+      1.1161295175552368,
+      1.117676019668579
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "how long do nhl players stay on waivers",
+    "valid_distinct_candidates": 15,
+    "pool_size": 15,
+    "selected_candidate_ids": [
+      5,
+      13,
+      17,
+      8
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6965604921181997,
+    "selected_max_similarity": 0.8478502631187439,
+    "selected_raw_relevance": [
+      1.2042032480239868,
+      1.1380953788757324,
+      1.2000784873962402,
+      1.2376093864440918
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "how long do nhl players stay on waivers",
+    "valid_distinct_candidates": 15,
+    "pool_size": 15,
+    "selected_candidate_ids": [
+      5,
+      13,
+      17,
+      16
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6384210834900538,
+    "selected_max_similarity": 0.7697411179542542,
+    "selected_raw_relevance": [
+      1.2042032480239868,
+      1.1380953788757324,
+      1.2000784873962402,
+      1.0686944723129272
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "how long do nhl players stay on waivers",
+    "valid_distinct_candidates": 15,
+    "pool_size": 15,
+    "selected_candidate_ids": [
+      6,
+      3,
+      2,
+      4
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8720199863115946,
+    "selected_max_similarity": 0.9291790127754211,
+    "selected_raw_relevance": [
+      1.318177342414856,
+      1.2935452461242676,
+      1.2879441976547241,
+      1.2641258239746094
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who stepped out of the dithyrambic chorus to become the first actor",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      11,
+      5,
+      10,
+      9
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8002512057622274,
+    "selected_max_similarity": 0.9881577491760254,
+    "selected_raw_relevance": [
+      1.2366175651550293,
+      1.4824864864349365,
+      1.2698992490768433,
+      1.2059508562088013
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who stepped out of the dithyrambic chorus to become the first actor",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      11,
+      5,
+      9,
+      2
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.763912965854009,
+    "selected_max_similarity": 0.7934919595718384,
+    "selected_raw_relevance": [
+      1.2366175651550293,
+      1.4824864864349365,
+      1.2059508562088013,
+      1.202406644821167
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who stepped out of the dithyrambic chorus to become the first actor",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      15,
+      5,
+      18,
+      6
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7992567420005798,
+    "selected_max_similarity": 0.8549018502235413,
+    "selected_raw_relevance": [
+      1.5443943738937378,
+      1.4824864864349365,
+      1.4519617557525635,
+      1.420265555381775
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who sings jungle book i wanna be like you",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      3,
+      15,
+      18,
+      13
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8342629671096802,
+    "selected_max_similarity": 0.8918429017066956,
+    "selected_raw_relevance": [
+      1.41861093044281,
+      1.275628685951233,
+      1.07679283618927,
+      1.3035293817520142
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who sings jungle book i wanna be like you",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      3,
+      9,
+      5,
+      19
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7728893260161082,
+    "selected_max_similarity": 0.7937535047531128,
+    "selected_raw_relevance": [
+      1.41861093044281,
+      1.2323033809661865,
+      1.073573350906372,
+      1.0515201091766357
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who sings jungle book i wanna be like you",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      2,
+      3,
+      10,
+      13
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8749706347783407,
+    "selected_max_similarity": 0.9198713302612305,
+    "selected_raw_relevance": [
+      1.420940637588501,
+      1.41861093044281,
+      1.355198621749878,
+      1.3035293817520142
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "when did the apple iphone se come out",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      3,
+      12,
+      19,
+      18
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7797679801781973,
+    "selected_max_similarity": 0.8689983487129211,
+    "selected_raw_relevance": [
+      1.0541410446166992,
+      1.0165852308273315,
+      0.9697673320770264,
+      1.057456135749817
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "when did the apple iphone se come out",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      3,
+      12,
+      8,
+      14
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6274694303671519,
+    "selected_max_similarity": 0.7683376669883728,
+    "selected_raw_relevance": [
+      1.0541410446166992,
+      1.0165852308273315,
+      0.8583692312240601,
+      0.9049844741821289
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "when did the apple iphone se come out",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      17,
+      1,
+      13,
+      3
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7575795650482178,
+    "selected_max_similarity": 0.8260432481765747,
+    "selected_raw_relevance": [
+      1.1036689281463623,
+      1.0975264310836792,
+      1.0548175573349,
+      1.0541410446166992
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "when was the first underwater cable laid beneath the english channel",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      19,
+      14,
+      15,
+      0
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7888018190860748,
+    "selected_max_similarity": 0.9251139760017395,
+    "selected_raw_relevance": [
+      1.3139019012451172,
+      1.1302274465560913,
+      1.2564029693603516,
+      1.2969088554382324
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "when was the first underwater cable laid beneath the english channel",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      19,
+      14,
+      1,
+      15
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 1,
+    "selected_mean_similarity": 0.7817167639732361,
+    "selected_max_similarity": 0.9251139760017395,
+    "selected_raw_relevance": [
+      1.3139019012451172,
+      1.1302274465560913,
+      1.333350658416748,
+      1.2564029693603516
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "when was the first underwater cable laid beneath the english channel",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      4,
+      8,
+      2,
+      3
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8490882714589437,
+    "selected_max_similarity": 0.9224114418029785,
+    "selected_raw_relevance": [
+      1.4691740274429321,
+      1.363383412361145,
+      1.4088003635406494,
+      1.3679463863372803
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "where is the setting for beauty and the beast",
+    "valid_distinct_candidates": 17,
+    "pool_size": 17,
+    "selected_candidate_ids": [
+      13,
+      2,
+      15,
+      1
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.751323789358139,
+    "selected_max_similarity": 0.8620595335960388,
+    "selected_raw_relevance": [
+      1.124683141708374,
+      0.9262011051177979,
+      1.2347328662872314,
+      0.9128386378288269
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "where is the setting for beauty and the beast",
+    "valid_distinct_candidates": 17,
+    "pool_size": 17,
+    "selected_candidate_ids": [
+      13,
+      2,
+      15,
+      5
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7311468124389648,
+    "selected_max_similarity": 0.7812315225601196,
+    "selected_raw_relevance": [
+      1.124683141708374,
+      0.9262011051177979,
+      1.2347328662872314,
+      1.1278290748596191
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "where is the setting for beauty and the beast",
+    "valid_distinct_candidates": 17,
+    "pool_size": 17,
+    "selected_candidate_ids": [
+      17,
+      8,
+      15,
+      13
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7952970465024313,
+    "selected_max_similarity": 0.9157437682151794,
+    "selected_raw_relevance": [
+      1.2723625898361206,
+      1.173078179359436,
+      1.2347328662872314,
+      1.124683141708374
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "where does the donkey talk in the bible",
+    "valid_distinct_candidates": 15,
+    "pool_size": 15,
+    "selected_candidate_ids": [
+      8,
+      14,
+      15,
+      5
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7099891801675161,
+    "selected_max_similarity": 0.9003750085830688,
+    "selected_raw_relevance": [
+      1.0170657634735107,
+      1.1380435228347778,
+      0.6318763494491577,
+      1.0433706045150757
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "where does the donkey talk in the bible",
+    "valid_distinct_candidates": 15,
+    "pool_size": 15,
+    "selected_candidate_ids": [
+      8,
+      14,
+      15,
+      0
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6232778529326121,
+    "selected_max_similarity": 0.7467288374900818,
+    "selected_raw_relevance": [
+      1.0170657634735107,
+      1.1380435228347778,
+      0.6318763494491577,
+      0.9985273480415344
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "where does the donkey talk in the bible",
+    "valid_distinct_candidates": 15,
+    "pool_size": 15,
+    "selected_candidate_ids": [
+      12,
+      1,
+      6,
+      19
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6485156317551931,
+    "selected_max_similarity": 0.6936438679695129,
+    "selected_raw_relevance": [
+      1.2195374965667725,
+      1.161262035369873,
+      1.019418478012085,
+      1.024006724357605
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who sings it's my party and i cry if i want to",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      15,
+      10,
+      18,
+      14
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8546548386414846,
+    "selected_max_similarity": 0.9074301719665527,
+    "selected_raw_relevance": [
+      1.0435936450958252,
+      1.1142499446868896,
+      1.018664002418518,
+      0.989770233631134
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who sings it's my party and i cry if i want to",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      15,
+      4,
+      13,
+      9
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.716413676738739,
+    "selected_max_similarity": 0.7922475337982178,
+    "selected_raw_relevance": [
+      1.0435936450958252,
+      1.2805899381637573,
+      1.0946168899536133,
+      0.7461739778518677
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who sings it's my party and i cry if i want to",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      4,
+      1,
+      12,
+      0
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8716985384623209,
+    "selected_max_similarity": 0.9337190985679626,
+    "selected_raw_relevance": [
+      1.2805899381637573,
+      1.2722232341766357,
+      1.261328935623169,
+      1.2241021394729614
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who holds the world record for the most world records",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      13,
+      16,
+      5,
+      9
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7880315681298574,
+    "selected_max_similarity": 0.8829383254051208,
+    "selected_raw_relevance": [
+      1.1914281845092773,
+      0.8253611922264099,
+      1.0016533136367798,
+      0.8272782564163208
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who holds the world record for the most world records",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      13,
+      16,
+      9,
+      8
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7634395162264506,
+    "selected_max_similarity": 0.7919876575469971,
+    "selected_raw_relevance": [
+      1.1914281845092773,
+      0.8253611922264099,
+      0.8272782564163208,
+      1.0164411067962646
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who holds the world record for the most world records",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      12,
+      7,
+      10,
+      14
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8646238446235657,
+    "selected_max_similarity": 0.8905308842658997,
+    "selected_raw_relevance": [
+      1.331555962562561,
+      1.271081805229187,
+      1.2602167129516602,
+      1.2511260509490967
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who sang on great gig in the sky",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      14,
+      6,
+      10,
+      2
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7058288405338923,
+    "selected_max_similarity": 0.8862308263778687,
+    "selected_raw_relevance": [
+      1.0479912757873535,
+      0.8055331707000732,
+      1.2622677087783813,
+      1.214613914489746
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who sang on great gig in the sky",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      14,
+      6,
+      5,
+      15
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6527947038412094,
+    "selected_max_similarity": 0.7859210968017578,
+    "selected_raw_relevance": [
+      1.0479912757873535,
+      0.8055331707000732,
+      0.9254490733146667,
+      1.1723922491073608
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who sang on great gig in the sky",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      13,
+      9,
+      10,
+      15
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6743966937065125,
+    "selected_max_similarity": 0.8863903880119324,
+    "selected_raw_relevance": [
+      1.2660669088363647,
+      1.0813865661621094,
+      1.2622677087783813,
+      1.1723922491073608
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "how many seasons of from dusk till dawn are there",
+    "valid_distinct_candidates": 3,
+    "pool_size": 4,
+    "selected_candidate_ids": [
+      18,
+      15,
+      19,
+      20
+    ],
+    "original_fallback_selected": 1,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7381365795930227,
+    "selected_max_similarity": 0.9143393635749817,
+    "selected_raw_relevance": [
+      0.9157005548477173,
+      0.9908323884010315,
+      0.9941465854644775,
+      0.8621232509613037
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "how many seasons of from dusk till dawn are there",
+    "valid_distinct_candidates": 3,
+    "pool_size": 4,
+    "selected_candidate_ids": [
+      18,
+      20,
+      15,
+      19
+    ],
+    "original_fallback_selected": 1,
+    "rejection_fill_count": 2,
+    "selected_mean_similarity": 0.7381365795930227,
+    "selected_max_similarity": 0.9143393635749817,
+    "selected_raw_relevance": [
+      0.9157005548477173,
+      0.8621232509613037,
+      0.9908323884010315,
+      0.9941465854644775
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "how many seasons of from dusk till dawn are there",
+    "valid_distinct_candidates": 3,
+    "pool_size": 4,
+    "selected_candidate_ids": [
+      19,
+      15,
+      18,
+      20
+    ],
+    "original_fallback_selected": 1,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7381365795930227,
+    "selected_max_similarity": 0.9143393635749817,
+    "selected_raw_relevance": [
+      0.9941465854644775,
+      0.9908323884010315,
+      0.9157005548477173,
+      0.8621232509613037
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who is responsible for introducing the principle of uniformitarianism",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      14,
+      4,
+      18,
+      16
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7809886435667673,
+    "selected_max_similarity": 0.923278272151947,
+    "selected_raw_relevance": [
+      1.0331920385360718,
+      1.0396449565887451,
+      0.9584152102470398,
+      0.8752506375312805
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who is responsible for introducing the principle of uniformitarianism",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      14,
+      4,
+      18,
+      17
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7389915585517883,
+    "selected_max_similarity": 0.7936314344406128,
+    "selected_raw_relevance": [
+      1.0331920385360718,
+      1.0396449565887451,
+      0.9584152102470398,
+      1.315104365348816
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who is responsible for introducing the principle of uniformitarianism",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      7,
+      17,
+      12,
+      15
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8074845373630524,
+    "selected_max_similarity": 0.8666539788246155,
+    "selected_raw_relevance": [
+      1.3777292966842651,
+      1.315104365348816,
+      1.2493432760238647,
+      1.162797451019287
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "when did the astros change from the national league to the american league",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      10,
+      8,
+      9,
+      2
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8268181085586548,
+    "selected_max_similarity": 0.9126728177070618,
+    "selected_raw_relevance": [
+      0.9862765669822693,
+      1.0062223672866821,
+      0.9863153100013733,
+      0.9175621271133423
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "when did the astros change from the national league to the american league",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      10,
+      18,
+      8,
+      9
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 2,
+    "selected_mean_similarity": 0.8050522903601328,
+    "selected_max_similarity": 0.9126728177070618,
+    "selected_raw_relevance": [
+      0.9862765669822693,
+      0.9783467054367065,
+      1.0062223672866821,
+      0.9863153100013733
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "when did the astros change from the national league to the american league",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      16,
+      15,
+      17,
+      11
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8828382988770803,
+    "selected_max_similarity": 0.9848140478134155,
+    "selected_raw_relevance": [
+      1.1248079538345337,
+      1.1126059293746948,
+      1.1179009675979614,
+      1.0659219026565552
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "jharkhand which festival is associated with cattle worship",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      5,
+      8,
+      12,
+      1
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8781339625517527,
+    "selected_max_similarity": 0.9171959757804871,
+    "selected_raw_relevance": [
+      1.4528636932373047,
+      1.4100842475891113,
+      1.404093861579895,
+      1.4496002197265625
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "jharkhand which festival is associated with cattle worship",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      5,
+      8,
+      12,
+      1
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 3,
+    "selected_mean_similarity": 0.8781339625517527,
+    "selected_max_similarity": 0.9171959757804871,
+    "selected_raw_relevance": [
+      1.4528636932373047,
+      1.4100842475891113,
+      1.404093861579895,
+      1.4496002197265625
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "jharkhand which festival is associated with cattle worship",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      6,
+      7,
+      1,
+      5
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8637753327687582,
+    "selected_max_similarity": 0.9153832197189331,
+    "selected_raw_relevance": [
+      1.5119876861572266,
+      1.499647855758667,
+      1.4496002197265625,
+      1.4528636932373047
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "what is the center of heredity in a cell",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      7,
+      1,
+      14,
+      15
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.736087848742803,
+    "selected_max_similarity": 0.7974998354911804,
+    "selected_raw_relevance": [
+      1.115954041481018,
+      1.2195135354995728,
+      1.0756175518035889,
+      1.0637168884277344
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "what is the center of heredity in a cell",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      7,
+      1,
+      14,
+      15
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.736087848742803,
+    "selected_max_similarity": 0.7974998354911804,
+    "selected_raw_relevance": [
+      1.115954041481018,
+      1.2195135354995728,
+      1.0756175518035889,
+      1.0637168884277344
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "what is the center of heredity in a cell",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      2,
+      4,
+      3,
+      1
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8623599807421366,
+    "selected_max_similarity": 0.909611701965332,
+    "selected_raw_relevance": [
+      1.2886683940887451,
+      1.2824387550354004,
+      1.2057175636291504,
+      1.2195135354995728
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "what is the name of season 6 of american horror story",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      16,
+      17,
+      18,
+      15
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.872870534658432,
+    "selected_max_similarity": 0.9277586340904236,
+    "selected_raw_relevance": [
+      1.1697869300842285,
+      1.0774260759353638,
+      0.9307771325111389,
+      0.9655522108078003
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "what is the name of season 6 of american horror story",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      16,
+      14,
+      5,
+      17
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 1,
+    "selected_mean_similarity": 0.7644960979620615,
+    "selected_max_similarity": 0.9043360948562622,
+    "selected_raw_relevance": [
+      1.1697869300842285,
+      1.3102748394012451,
+      1.024099349975586,
+      1.0774260759353638
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "what is the name of season 6 of american horror story",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      14,
+      12,
+      13,
+      16
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.830118844906489,
+    "selected_max_similarity": 0.9439457058906555,
+    "selected_raw_relevance": [
+      1.3102748394012451,
+      1.287847638130188,
+      1.253312349319458,
+      1.1697869300842285
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who played big enos in smokey and the bandit",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      10,
+      17,
+      19,
+      18
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8865986367066702,
+    "selected_max_similarity": 0.8987728953361511,
+    "selected_raw_relevance": [
+      1.1246612071990967,
+      1.239412784576416,
+      1.4237984418869019,
+      1.313530445098877
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who played big enos in smokey and the bandit",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      10,
+      17,
+      19,
+      18
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 3,
+    "selected_mean_similarity": 0.8865986367066702,
+    "selected_max_similarity": 0.8987728953361511,
+    "selected_raw_relevance": [
+      1.1246612071990967,
+      1.239412784576416,
+      1.4237984418869019,
+      1.313530445098877
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who played big enos in smokey and the bandit",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      2,
+      15,
+      4,
+      5
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8556720614433289,
+    "selected_max_similarity": 0.9003221988677979,
+    "selected_raw_relevance": [
+      1.5750715732574463,
+      1.5058567523956299,
+      1.4948869943618774,
+      1.4925872087478638
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "where does sex and the city take place",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      2,
+      6,
+      12,
+      7
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7772003809611002,
+    "selected_max_similarity": 0.9105406999588013,
+    "selected_raw_relevance": [
+      1.107771396636963,
+      1.1071926355361938,
+      1.1248819828033447,
+      1.1468042135238647
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "where does sex and the city take place",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      2,
+      12,
+      1,
+      8
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7252161204814911,
+    "selected_max_similarity": 0.7706859707832336,
+    "selected_raw_relevance": [
+      1.107771396636963,
+      1.1248819828033447,
+      1.0962634086608887,
+      1.1245317459106445
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "where does sex and the city take place",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      5,
+      12,
+      13,
+      3
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7480642199516296,
+    "selected_max_similarity": 0.8145860433578491,
+    "selected_raw_relevance": [
+      1.2324397563934326,
+      1.1248819828033447,
+      1.142437219619751,
+      1.1424858570098877
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who is considered the father of modern behaviorism",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      14,
+      4,
+      3,
+      15
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7570425371328989,
+    "selected_max_similarity": 0.8685752749443054,
+    "selected_raw_relevance": [
+      1.226274847984314,
+      1.2245242595672607,
+      1.211427927017212,
+      1.2541667222976685
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who is considered the father of modern behaviorism",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      14,
+      4,
+      15,
+      5
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7279790242513021,
+    "selected_max_similarity": 0.7707087397575378,
+    "selected_raw_relevance": [
+      1.226274847984314,
+      1.2245242595672607,
+      1.2541667222976685,
+      1.2346595525741577
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who is considered the father of modern behaviorism",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      8,
+      11,
+      10,
+      0
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8173546493053436,
+    "selected_max_similarity": 0.8629298806190491,
+    "selected_raw_relevance": [
+      1.4242900609970093,
+      1.365329623222351,
+      1.3322203159332275,
+      1.3049297332763672
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "joined mexico and the united states to form nafta",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      9,
+      17,
+      13,
+      2
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.716237485408783,
+    "selected_max_similarity": 0.8487380146980286,
+    "selected_raw_relevance": [
+      1.0426424741744995,
+      1.0700350999832153,
+      1.1647844314575195,
+      1.170008897781372
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "joined mexico and the united states to form nafta",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      9,
+      13,
+      19,
+      17
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 1,
+    "selected_mean_similarity": 0.758504182100296,
+    "selected_max_similarity": 0.931406557559967,
+    "selected_raw_relevance": [
+      1.0426424741744995,
+      1.1647844314575195,
+      1.0037906169891357,
+      1.0700350999832153
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "joined mexico and the united states to form nafta",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      7,
+      10,
+      6,
+      4
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.78301074107488,
+    "selected_max_similarity": 0.9507836103439331,
+    "selected_raw_relevance": [
+      1.2439075708389282,
+      1.2142125368118286,
+      1.2422162294387817,
+      1.2083425521850586
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "where do the elves go on the boat in lord of the rings",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      17,
+      16,
+      18,
+      10
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7352912127971649,
+    "selected_max_similarity": 0.9588406682014465,
+    "selected_raw_relevance": [
+      1.1227309703826904,
+      1.0725350379943848,
+      1.0257887840270996,
+      1.0835682153701782
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "where do the elves go on the boat in lord of the rings",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      17,
+      16,
+      10,
+      4
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6875748137633005,
+    "selected_max_similarity": 0.732313871383667,
+    "selected_raw_relevance": [
+      1.1227309703826904,
+      1.0725350379943848,
+      1.0835682153701782,
+      0.9841461181640625
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "where do the elves go on the boat in lord of the rings",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      8,
+      13,
+      7,
+      9
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7995518247286478,
+    "selected_max_similarity": 0.9285736680030823,
+    "selected_raw_relevance": [
+      1.2621976137161255,
+      1.2392667531967163,
+      1.2532495260238647,
+      1.2022697925567627
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who is the guy that jumped from space",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      7,
+      15,
+      8,
+      13
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.764278252919515,
+    "selected_max_similarity": 0.8771630525588989,
+    "selected_raw_relevance": [
+      0.9522451758384705,
+      0.9964281320571899,
+      0.9009632468223572,
+      0.8257121443748474
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who is the guy that jumped from space",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      7,
+      15,
+      14,
+      0
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6848098735014597,
+    "selected_max_similarity": 0.7376430630683899,
+    "selected_raw_relevance": [
+      0.9522451758384705,
+      0.9964281320571899,
+      0.8887587785720825,
+      1.0140430927276611
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who is the guy that jumped from space",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      18,
+      0,
+      15,
+      3
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7844336330890656,
+    "selected_max_similarity": 0.8910011053085327,
+    "selected_raw_relevance": [
+      1.0217053890228271,
+      1.0140430927276611,
+      0.9964281320571899,
+      0.9893115758895874
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who won the american league pennant in 2017",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      15,
+      13,
+      6,
+      19
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7640851140022278,
+    "selected_max_similarity": 0.8424791693687439,
+    "selected_raw_relevance": [
+      0.9586964249610901,
+      1.0899901390075684,
+      1.0614559650421143,
+      1.0497690439224243
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who won the american league pennant in 2017",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      15,
+      13,
+      6,
+      3
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.728675494591395,
+    "selected_max_similarity": 0.7772938013076782,
+    "selected_raw_relevance": [
+      0.9586964249610901,
+      1.0899901390075684,
+      1.0614559650421143,
+      1.0085718631744385
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who won the american league pennant in 2017",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      14,
+      11,
+      12,
+      10
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8523308436075846,
+    "selected_max_similarity": 0.90744549036026,
+    "selected_raw_relevance": [
+      1.1992865800857544,
+      1.1595971584320068,
+      1.1387755870819092,
+      1.113800048828125
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "when did hollywood become the centre of the film industry",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      19,
+      18,
+      6,
+      9
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.789241890112559,
+    "selected_max_similarity": 0.9003450274467468,
+    "selected_raw_relevance": [
+      1.0265058279037476,
+      1.0487126111984253,
+      1.032360553741455,
+      0.8903558254241943
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "when did hollywood become the centre of the film industry",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      19,
+      9,
+      1,
+      10
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7536901434262594,
+    "selected_max_similarity": 0.797700047492981,
+    "selected_raw_relevance": [
+      1.0265058279037476,
+      0.8903558254241943,
+      1.0934580564498901,
+      1.0246522426605225
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "when did hollywood become the centre of the film industry",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      13,
+      2,
+      7,
+      11
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8007388313611349,
+    "selected_max_similarity": 0.8217142224311829,
+    "selected_raw_relevance": [
+      1.1093482971191406,
+      1.108640432357788,
+      1.0994722843170166,
+      1.0731152296066284
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "where are the cardiac and vasomotor centers found",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      11,
+      14,
+      7,
+      6
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7285177111625671,
+    "selected_max_similarity": 0.9261640310287476,
+    "selected_raw_relevance": [
+      1.2155828475952148,
+      1.1741530895233154,
+      1.2068861722946167,
+      1.2469933032989502
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "where are the cardiac and vasomotor centers found",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      11,
+      7,
+      15,
+      1
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.710515429576238,
+    "selected_max_similarity": 0.7764843106269836,
+    "selected_raw_relevance": [
+      1.2155828475952148,
+      1.2068861722946167,
+      1.066994071006775,
+      0.9921266436576843
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "where are the cardiac and vasomotor centers found",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      17,
+      6,
+      10,
+      8
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6838757495085398,
+    "selected_max_similarity": 0.7846056222915649,
+    "selected_raw_relevance": [
+      1.349861741065979,
+      1.2469933032989502,
+      1.2342787981033325,
+      1.2343560457229614
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who plays the little girl in jurassic park",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      9,
+      8,
+      2,
+      1
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7506261070569357,
+    "selected_max_similarity": 0.8214545249938965,
+    "selected_raw_relevance": [
+      1.2657039165496826,
+      1.378718376159668,
+      1.2498664855957031,
+      1.1565743684768677
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who plays the little girl in jurassic park",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      9,
+      8,
+      2,
+      10
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.705327699581782,
+    "selected_max_similarity": 0.7453504204750061,
+    "selected_raw_relevance": [
+      1.2657039165496826,
+      1.378718376159668,
+      1.2498664855957031,
+      1.1872864961624146
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who plays the little girl in jurassic park",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      15,
+      8,
+      5,
+      17
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7482100129127502,
+    "selected_max_similarity": 0.8752714991569519,
+    "selected_raw_relevance": [
+      1.4276082515716553,
+      1.378718376159668,
+      1.3147717714309692,
+      1.3436869382858276
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "when does star wars battlefront 2 com out",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      12,
+      10,
+      16,
+      0
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.887787789106369,
+    "selected_max_similarity": 0.9547674655914307,
+    "selected_raw_relevance": [
+      1.077060580253601,
+      1.0526522397994995,
+      1.0496841669082642,
+      1.0644327402114868
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "when does star wars battlefront 2 com out",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      12,
+      3,
+      17,
+      8
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7503763933976492,
+    "selected_max_similarity": 0.7904060482978821,
+    "selected_raw_relevance": [
+      1.077060580253601,
+      1.0926995277404785,
+      1.0042285919189453,
+      1.1234362125396729
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "when does star wars battlefront 2 com out",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      5,
+      8,
+      6,
+      13
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8472877740859985,
+    "selected_max_similarity": 0.9929749369621277,
+    "selected_raw_relevance": [
+      1.1408488750457764,
+      1.1234362125396729,
+      1.134897232055664,
+      1.1031948328018188
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "how many episodes of greys anatomy season 14",
+    "valid_distinct_candidates": 17,
+    "pool_size": 17,
+    "selected_candidate_ids": [
+      12,
+      16,
+      9,
+      13
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7519331276416779,
+    "selected_max_similarity": 0.8240454196929932,
+    "selected_raw_relevance": [
+      1.1229544878005981,
+      1.2807772159576416,
+      1.171321988105774,
+      1.1936620473861694
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "how many episodes of greys anatomy season 14",
+    "valid_distinct_candidates": 17,
+    "pool_size": 17,
+    "selected_candidate_ids": [
+      12,
+      16,
+      13,
+      4
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6964402397473654,
+    "selected_max_similarity": 0.7360472083091736,
+    "selected_raw_relevance": [
+      1.1229544878005981,
+      1.2807772159576416,
+      1.1936620473861694,
+      1.2223188877105713
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "how many episodes of greys anatomy season 14",
+    "valid_distinct_candidates": 17,
+    "pool_size": 17,
+    "selected_candidate_ids": [
+      15,
+      2,
+      16,
+      1
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8149827520052592,
+    "selected_max_similarity": 0.8780694007873535,
+    "selected_raw_relevance": [
+      1.2929465770721436,
+      1.2885844707489014,
+      1.2807772159576416,
+      1.2692466974258423
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who proposed evolution in 1859 as the basis of biological development",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      1,
+      6,
+      2,
+      14
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.833975613117218,
+    "selected_max_similarity": 0.9680423736572266,
+    "selected_raw_relevance": [
+      1.1250864267349243,
+      1.1893219947814941,
+      1.161759853363037,
+      1.1310300827026367
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who proposed evolution in 1859 as the basis of biological development",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      1,
+      14,
+      19,
+      6
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 1,
+    "selected_mean_similarity": 0.7820425530274709,
+    "selected_max_similarity": 0.8285298943519592,
+    "selected_raw_relevance": [
+      1.1250864267349243,
+      1.1310300827026367,
+      1.2708711624145508,
+      1.1893219947814941
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who proposed evolution in 1859 as the basis of biological development",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      15,
+      4,
+      19,
+      17
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8512181838353475,
+    "selected_max_similarity": 0.8912081718444824,
+    "selected_raw_relevance": [
+      1.311523675918579,
+      1.2923569679260254,
+      1.2708711624145508,
+      1.2750301361083984
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "does the jungle book take place in india",
+    "valid_distinct_candidates": 13,
+    "pool_size": 13,
+    "selected_candidate_ids": [
+      18,
+      10,
+      2,
+      5
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.5910852551460266,
+    "selected_max_similarity": 0.6730391979217529,
+    "selected_raw_relevance": [
+      1.4434863328933716,
+      1.2960482835769653,
+      1.2029982805252075,
+      1.2695610523223877
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "does the jungle book take place in india",
+    "valid_distinct_candidates": 13,
+    "pool_size": 13,
+    "selected_candidate_ids": [
+      18,
+      10,
+      2,
+      5
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.5910852551460266,
+    "selected_max_similarity": 0.6730391979217529,
+    "selected_raw_relevance": [
+      1.4434863328933716,
+      1.2960482835769653,
+      1.2029982805252075,
+      1.2695610523223877
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "does the jungle book take place in india",
+    "valid_distinct_candidates": 13,
+    "pool_size": 13,
+    "selected_candidate_ids": [
+      16,
+      18,
+      19,
+      17
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.9050382673740387,
+    "selected_max_similarity": 0.9396812915802002,
+    "selected_raw_relevance": [
+      1.450221300125122,
+      1.4434863328933716,
+      1.417443871498108,
+      1.3785477876663208
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who wrote the song what child is this",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      12,
+      14,
+      5,
+      15
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7025764882564545,
+    "selected_max_similarity": 0.8318092226982117,
+    "selected_raw_relevance": [
+      1.2903355360031128,
+      1.152727484703064,
+      1.1358336210250854,
+      1.0220837593078613
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who wrote the song what child is this",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      12,
+      5,
+      1,
+      16
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7238795459270477,
+    "selected_max_similarity": 0.7865932583808899,
+    "selected_raw_relevance": [
+      1.2903355360031128,
+      1.1358336210250854,
+      1.1475844383239746,
+      1.3392927646636963
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who wrote the song what child is this",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      16,
+      12,
+      7,
+      19
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7531762719154358,
+    "selected_max_similarity": 0.857187807559967,
+    "selected_raw_relevance": [
+      1.3392927646636963,
+      1.2903355360031128,
+      1.3071879148483276,
+      1.1453070640563965
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who won the most mvp awards in the nba",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      13,
+      16,
+      7,
+      19
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8669946690400442,
+    "selected_max_similarity": 0.9149031639099121,
+    "selected_raw_relevance": [
+      0.9677010178565979,
+      1.173099398612976,
+      1.004522442817688,
+      1.265748143196106
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who won the most mvp awards in the nba",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      13,
+      4,
+      12,
+      16
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 1,
+    "selected_mean_similarity": 0.7888228495915731,
+    "selected_max_similarity": 0.8354774713516235,
+    "selected_raw_relevance": [
+      0.9677010178565979,
+      1.1382004022598267,
+      1.2267744541168213,
+      1.173099398612976
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who won the most mvp awards in the nba",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      19,
+      0,
+      12,
+      17
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7975871960322062,
+    "selected_max_similarity": 0.9256373643875122,
+    "selected_raw_relevance": [
+      1.265748143196106,
+      1.2440508604049683,
+      1.2267744541168213,
+      1.2617131471633911
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "patents to produce and sell inventions are conveyed by the federal government for a period​ of",
+    "valid_distinct_candidates": 12,
+    "pool_size": 12,
+    "selected_candidate_ids": [
+      13,
+      2,
+      15,
+      12
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7547049820423126,
+    "selected_max_similarity": 0.851274847984314,
+    "selected_raw_relevance": [
+      1.2217470407485962,
+      1.4392929077148438,
+      1.392162561416626,
+      1.2957967519760132
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "patents to produce and sell inventions are conveyed by the federal government for a period​ of",
+    "valid_distinct_candidates": 12,
+    "pool_size": 12,
+    "selected_candidate_ids": [
+      13,
+      2,
+      15,
+      9
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7258628904819489,
+    "selected_max_similarity": 0.7991741895675659,
+    "selected_raw_relevance": [
+      1.2217470407485962,
+      1.4392929077148438,
+      1.392162561416626,
+      1.3337451219558716
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "patents to produce and sell inventions are conveyed by the federal government for a period​ of",
+    "valid_distinct_candidates": 12,
+    "pool_size": 12,
+    "selected_candidate_ids": [
+      2,
+      17,
+      3,
+      1
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7987686991691589,
+    "selected_max_similarity": 0.8700053691864014,
+    "selected_raw_relevance": [
+      1.4392929077148438,
+      1.3937679529190063,
+      1.406019926071167,
+      1.3757948875427246
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "the most stable mineral at the earth's surface",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      13,
+      0,
+      5,
+      3
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8397475083669027,
+    "selected_max_similarity": 0.9228315949440002,
+    "selected_raw_relevance": [
+      1.1310116052627563,
+      1.2282919883728027,
+      1.014473795890808,
+      1.2498388290405273
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "the most stable mineral at the earth's surface",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      13,
+      0,
+      5,
+      3
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 2,
+    "selected_mean_similarity": 0.8397475083669027,
+    "selected_max_similarity": 0.9228315949440002,
+    "selected_raw_relevance": [
+      1.1310116052627563,
+      1.2282919883728027,
+      1.014473795890808,
+      1.2498388290405273
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "the most stable mineral at the earth's surface",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      16,
+      3,
+      18,
+      10
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8081836501757304,
+    "selected_max_similarity": 0.8911116123199463,
+    "selected_raw_relevance": [
+      1.292489767074585,
+      1.2498388290405273,
+      1.2863609790802002,
+      1.2375725507736206
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "how many games in a row have the uconn women's basketball team won",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      12,
+      6,
+      5,
+      1
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8280570904413859,
+    "selected_max_similarity": 0.948483407497406,
+    "selected_raw_relevance": [
+      1.2977979183197021,
+      1.1584042310714722,
+      1.1355993747711182,
+      1.242952823638916
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "how many games in a row have the uconn women's basketball team won",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      12,
+      6,
+      18,
+      17
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7247079213460287,
+    "selected_max_similarity": 0.7816963195800781,
+    "selected_raw_relevance": [
+      1.2977979183197021,
+      1.1584042310714722,
+      1.33878755569458,
+      1.338450312614441
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "how many games in a row have the uconn women's basketball team won",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      18,
+      17,
+      12,
+      16
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7369548082351685,
+    "selected_max_similarity": 0.8828852772712708,
+    "selected_raw_relevance": [
+      1.33878755569458,
+      1.338450312614441,
+      1.2977979183197021,
+      1.3088150024414062
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "when did scotland last qualify for world cup",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      9,
+      12,
+      18,
+      5
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7781535387039185,
+    "selected_max_similarity": 0.9547160267829895,
+    "selected_raw_relevance": [
+      1.13877534866333,
+      1.2495564222335815,
+      1.1831917762756348,
+      1.1347359418869019
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "when did scotland last qualify for world cup",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      9,
+      12,
+      18,
+      1
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7516940832138062,
+    "selected_max_similarity": 0.7974859476089478,
+    "selected_raw_relevance": [
+      1.13877534866333,
+      1.2495564222335815,
+      1.1831917762756348,
+      1.146101713180542
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "when did scotland last qualify for world cup",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      12,
+      19,
+      14,
+      7
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7664813896020254,
+    "selected_max_similarity": 0.8591693043708801,
+    "selected_raw_relevance": [
+      1.2495564222335815,
+      1.2144172191619873,
+      1.2275902032852173,
+      1.2036628723144531
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who plays the main character in hacksaw ridge",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      10,
+      7,
+      6,
+      14
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6865842044353485,
+    "selected_max_similarity": 0.880761444568634,
+    "selected_raw_relevance": [
+      1.114418864250183,
+      1.123123288154602,
+      1.2645998001098633,
+      1.0797559022903442
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who plays the main character in hacksaw ridge",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      10,
+      7,
+      14,
+      15
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6715375284353892,
+    "selected_max_similarity": 0.7757437229156494,
+    "selected_raw_relevance": [
+      1.114418864250183,
+      1.123123288154602,
+      1.0797559022903442,
+      1.2406914234161377
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who plays the main character in hacksaw ridge",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      0,
+      1,
+      4,
+      17
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8378782371679941,
+    "selected_max_similarity": 0.8873347640037537,
+    "selected_raw_relevance": [
+      1.3802186250686646,
+      1.3679134845733643,
+      1.3183815479278564,
+      1.3132954835891724
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "where did the titanic sink at what ocean",
+    "valid_distinct_candidates": 17,
+    "pool_size": 17,
+    "selected_candidate_ids": [
+      16,
+      10,
+      0,
+      12
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.681148091952006,
+    "selected_max_similarity": 0.7933616042137146,
+    "selected_raw_relevance": [
+      1.0390281677246094,
+      1.0519925355911255,
+      1.0710511207580566,
+      1.0048460960388184
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "where did the titanic sink at what ocean",
+    "valid_distinct_candidates": 17,
+    "pool_size": 17,
+    "selected_candidate_ids": [
+      16,
+      10,
+      0,
+      12
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.681148091952006,
+    "selected_max_similarity": 0.7933616042137146,
+    "selected_raw_relevance": [
+      1.0390281677246094,
+      1.0519925355911255,
+      1.0710511207580566,
+      1.0048460960388184
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "where did the titanic sink at what ocean",
+    "valid_distinct_candidates": 17,
+    "pool_size": 17,
+    "selected_candidate_ids": [
+      4,
+      11,
+      3,
+      8
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7123588820298513,
+    "selected_max_similarity": 0.8198553919792175,
+    "selected_raw_relevance": [
+      1.1244633197784424,
+      1.0687190294265747,
+      1.0817433595657349,
+      1.0591412782669067
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "the concept of micro financing was developed by who in 1976",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      12,
+      8,
+      0,
+      1
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8244150976339976,
+    "selected_max_similarity": 0.9492048025131226,
+    "selected_raw_relevance": [
+      1.2847936153411865,
+      1.295885443687439,
+      1.2036865949630737,
+      1.2545573711395264
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "the concept of micro financing was developed by who in 1976",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      12,
+      3,
+      19,
+      8
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 1,
+    "selected_mean_similarity": 0.7917299568653107,
+    "selected_max_similarity": 0.8746858239173889,
+    "selected_raw_relevance": [
+      1.2847936153411865,
+      1.2475783824920654,
+      1.3740955591201782,
+      1.295885443687439
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "the concept of micro financing was developed by who in 1976",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      9,
+      19,
+      13,
+      5
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8236262798309326,
+    "selected_max_similarity": 0.9258911609649658,
+    "selected_raw_relevance": [
+      1.3803805112838745,
+      1.3740955591201782,
+      1.3562567234039307,
+      1.330212116241455
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "when is the world consumer right day celebrated",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      16,
+      7,
+      10,
+      2
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7696299652258555,
+    "selected_max_similarity": 0.8091517090797424,
+    "selected_raw_relevance": [
+      1.3924230337142944,
+      1.2435524463653564,
+      1.2411212921142578,
+      1.290817141532898
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "when is the world consumer right day celebrated",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      16,
+      7,
+      11,
+      4
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7246380945046743,
+    "selected_max_similarity": 0.7989168763160706,
+    "selected_raw_relevance": [
+      1.3924230337142944,
+      1.2435524463653564,
+      1.460314393043518,
+      1.2459518909454346
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "when is the world consumer right day celebrated",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      11,
+      19,
+      18,
+      14
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7769917945067087,
+    "selected_max_similarity": 0.89616459608078,
+    "selected_raw_relevance": [
+      1.460314393043518,
+      1.4505960941314697,
+      1.406748652458191,
+      1.4001059532165527
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "when is star wars the force awakens set",
+    "valid_distinct_candidates": 4,
+    "pool_size": 4,
+    "selected_candidate_ids": [
+      7,
+      6,
+      5,
+      8
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8251374860604604,
+    "selected_max_similarity": 0.8993797302246094,
+    "selected_raw_relevance": [
+      0.9912759065628052,
+      1.060547947883606,
+      0.9506763815879822,
+      1.0838866233825684
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "when is star wars the force awakens set",
+    "valid_distinct_candidates": 4,
+    "pool_size": 4,
+    "selected_candidate_ids": [
+      7,
+      5,
+      6,
+      8
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 2,
+    "selected_mean_similarity": 0.8251374860604604,
+    "selected_max_similarity": 0.8993797302246094,
+    "selected_raw_relevance": [
+      0.9912759065628052,
+      0.9506763815879822,
+      1.060547947883606,
+      1.0838866233825684
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "when is star wars the force awakens set",
+    "valid_distinct_candidates": 4,
+    "pool_size": 4,
+    "selected_candidate_ids": [
+      8,
+      6,
+      7,
+      5
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8251374860604604,
+    "selected_max_similarity": 0.8993797302246094,
+    "selected_raw_relevance": [
+      1.0838866233825684,
+      1.060547947883606,
+      0.9912759065628052,
+      0.9506763815879822
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who did the chiefs play in the playoffs",
+    "valid_distinct_candidates": 18,
+    "pool_size": 18,
+    "selected_candidate_ids": [
+      5,
+      0,
+      2,
+      12
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8128024935722351,
+    "selected_max_similarity": 0.9120305776596069,
+    "selected_raw_relevance": [
+      0.921197772026062,
+      0.9857369065284729,
+      0.8788080215454102,
+      0.9379831552505493
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who did the chiefs play in the playoffs",
+    "valid_distinct_candidates": 18,
+    "pool_size": 18,
+    "selected_candidate_ids": [
+      5,
+      0,
+      6,
+      14
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6748083134492239,
+    "selected_max_similarity": 0.7720527052879333,
+    "selected_raw_relevance": [
+      0.921197772026062,
+      0.9857369065284729,
+      0.8851464986801147,
+      0.8646110892295837
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who did the chiefs play in the playoffs",
+    "valid_distinct_candidates": 18,
+    "pool_size": 18,
+    "selected_candidate_ids": [
+      11,
+      1,
+      10,
+      4
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.900563249985377,
+    "selected_max_similarity": 0.9325342178344727,
+    "selected_raw_relevance": [
+      1.0440348386764526,
+      1.0151742696762085,
+      1.0128819942474365,
+      0.9888765215873718
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "what does the adrenal gland produce that is necessary for the sympathetic nervous system to function",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      15,
+      5,
+      9,
+      12
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8183110654354095,
+    "selected_max_similarity": 0.9264266490936279,
+    "selected_raw_relevance": [
+      1.1902341842651367,
+      1.1898151636123657,
+      1.3018451929092407,
+      1.154466152191162
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "what does the adrenal gland produce that is necessary for the sympathetic nervous system to function",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      15,
+      12,
+      2,
+      5
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 1,
+    "selected_mean_similarity": 0.80223415295283,
+    "selected_max_similarity": 0.900653064250946,
+    "selected_raw_relevance": [
+      1.1902341842651367,
+      1.154466152191162,
+      1.095768928527832,
+      1.1898151636123657
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "what does the adrenal gland produce that is necessary for the sympathetic nervous system to function",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      9,
+      8,
+      17,
+      10
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8369175791740417,
+    "selected_max_similarity": 0.9339146018028259,
+    "selected_raw_relevance": [
+      1.3018451929092407,
+      1.2983782291412354,
+      1.218936800956726,
+      1.2135601043701172
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who was the oldest man elected president of usa",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      17,
+      2,
+      12,
+      3
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7236502468585968,
+    "selected_max_similarity": 0.9304977059364319,
+    "selected_raw_relevance": [
+      1.3326876163482666,
+      0.9363824129104614,
+      1.0418988466262817,
+      1.0258935689926147
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who was the oldest man elected president of usa",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      17,
+      2,
+      12,
+      3
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 1,
+    "selected_mean_similarity": 0.7236502468585968,
+    "selected_max_similarity": 0.9304977059364319,
+    "selected_raw_relevance": [
+      1.3326876163482666,
+      0.9363824129104614,
+      1.0418988466262817,
+      1.0258935689926147
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who was the oldest man elected president of usa",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      17,
+      16,
+      5,
+      7
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8664339383443197,
+    "selected_max_similarity": 0.9298901557922363,
+    "selected_raw_relevance": [
+      1.3326876163482666,
+      1.3301031589508057,
+      1.2914457321166992,
+      1.2554703950881958
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "a synonym for the content component of communication is",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      4,
+      11,
+      6,
+      18
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6787791748841604,
+    "selected_max_similarity": 0.7463234663009644,
+    "selected_raw_relevance": [
+      0.9855604767799377,
+      1.2509236335754395,
+      1.0156205892562866,
+      1.3395979404449463
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "a synonym for the content component of communication is",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      4,
+      11,
+      6,
+      18
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6787791748841604,
+    "selected_max_similarity": 0.7463234663009644,
+    "selected_raw_relevance": [
+      0.9855604767799377,
+      1.2509236335754395,
+      1.0156205892562866,
+      1.3395979404449463
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "a synonym for the content component of communication is",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      19,
+      7,
+      17,
+      18
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.819536417722702,
+    "selected_max_similarity": 0.879738450050354,
+    "selected_raw_relevance": [
+      1.4912309646606445,
+      1.3338922262191772,
+      1.382997989654541,
+      1.3395979404449463
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "where do the sharks play in san jose",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      3,
+      9,
+      0,
+      19
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7366677224636078,
+    "selected_max_similarity": 0.934577465057373,
+    "selected_raw_relevance": [
+      1.2838687896728516,
+      1.1760634183883667,
+      1.184895396232605,
+      1.16334068775177
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "where do the sharks play in san jose",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      3,
+      9,
+      19,
+      14
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.712493767340978,
+    "selected_max_similarity": 0.7813184857368469,
+    "selected_raw_relevance": [
+      1.2838687896728516,
+      1.1760634183883667,
+      1.16334068775177,
+      1.0767697095870972
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "where do the sharks play in san jose",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      3,
+      7,
+      5,
+      1
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7859357297420502,
+    "selected_max_similarity": 0.8958075642585754,
+    "selected_raw_relevance": [
+      1.2838687896728516,
+      1.2827467918395996,
+      1.2314378023147583,
+      1.2479947805404663
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "where are more than half your bones located",
+    "valid_distinct_candidates": 18,
+    "pool_size": 18,
+    "selected_candidate_ids": [
+      8,
+      14,
+      15,
+      7
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.782947818438212,
+    "selected_max_similarity": 0.8376016616821289,
+    "selected_raw_relevance": [
+      0.8993861675262451,
+      0.8043315410614014,
+      0.7733975052833557,
+      0.9886101484298706
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "where are more than half your bones located",
+    "valid_distinct_candidates": 18,
+    "pool_size": 18,
+    "selected_candidate_ids": [
+      8,
+      14,
+      4,
+      13
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7382358511288961,
+    "selected_max_similarity": 0.7872714996337891,
+    "selected_raw_relevance": [
+      0.8993861675262451,
+      0.8043315410614014,
+      0.9295592904090881,
+      1.0485838651657104
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "where are more than half your bones located",
+    "valid_distinct_candidates": 18,
+    "pool_size": 18,
+    "selected_candidate_ids": [
+      13,
+      6,
+      3,
+      7
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7371975978215536,
+    "selected_max_similarity": 0.8635629415512085,
+    "selected_raw_relevance": [
+      1.0485838651657104,
+      0.9970360398292542,
+      1.0185174942016602,
+      0.9886101484298706
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who dies in the beginning of deathly hallows part 1",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      8,
+      1,
+      15,
+      2
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8200694819291433,
+    "selected_max_similarity": 0.868632435798645,
+    "selected_raw_relevance": [
+      1.2230411767959595,
+      1.3669027090072632,
+      1.3838742971420288,
+      1.3589435815811157
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who dies in the beginning of deathly hallows part 1",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      8,
+      2,
+      14,
+      1
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 1,
+    "selected_mean_similarity": 0.7960331837336222,
+    "selected_max_similarity": 0.8294925689697266,
+    "selected_raw_relevance": [
+      1.2230411767959595,
+      1.3589435815811157,
+      1.358251929283142,
+      1.3669027090072632
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who dies in the beginning of deathly hallows part 1",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      13,
+      15,
+      10,
+      11
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8577231367429098,
+    "selected_max_similarity": 0.9004353284835815,
+    "selected_raw_relevance": [
+      1.4155651330947876,
+      1.3838742971420288,
+      1.3841838836669922,
+      1.388082504272461
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who wrote the music phantom of the opera",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      6,
+      14,
+      3,
+      13
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7449001868565878,
+    "selected_max_similarity": 0.8486795425415039,
+    "selected_raw_relevance": [
+      1.0254015922546387,
+      1.186691403388977,
+      1.1548539400100708,
+      1.1408687829971313
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who wrote the music phantom of the opera",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      6,
+      14,
+      19,
+      1
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.683117667833964,
+    "selected_max_similarity": 0.7815752625465393,
+    "selected_raw_relevance": [
+      1.0254015922546387,
+      1.186691403388977,
+      0.994917631149292,
+      1.049044132232666
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who wrote the music phantom of the opera",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      14,
+      8,
+      11,
+      3
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7766515215237936,
+    "selected_max_similarity": 0.905898928642273,
+    "selected_raw_relevance": [
+      1.186691403388977,
+      1.1710745096206665,
+      1.1836538314819336,
+      1.1548539400100708
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who represented the state of tennessee in the scopes trial",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      9,
+      11,
+      15,
+      19
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8013774851957957,
+    "selected_max_similarity": 0.9008885622024536,
+    "selected_raw_relevance": [
+      1.404287576675415,
+      1.49052894115448,
+      1.4917964935302734,
+      1.4986509084701538
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who represented the state of tennessee in the scopes trial",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      9,
+      15,
+      4,
+      13
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7590764164924622,
+    "selected_max_similarity": 0.7837899923324585,
+    "selected_raw_relevance": [
+      1.404287576675415,
+      1.4917964935302734,
+      1.2185266017913818,
+      1.4184974431991577
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who represented the state of tennessee in the scopes trial",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      6,
+      19,
+      10,
+      1
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7034727235635122,
+    "selected_max_similarity": 0.8279032707214355,
+    "selected_raw_relevance": [
+      1.58210027217865,
+      1.4986509084701538,
+      1.5034056901931763,
+      1.4089776277542114
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "what river is associated with the city of rome",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      0,
+      10,
+      2,
+      17
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7212411165237427,
+    "selected_max_similarity": 0.910144567489624,
+    "selected_raw_relevance": [
+      1.1620324850082397,
+      0.9425644278526306,
+      1.1971622705459595,
+      0.9743446111679077
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "what river is associated with the city of rome",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      0,
+      10,
+      17,
+      9
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6865334411462148,
+    "selected_max_similarity": 0.7614476680755615,
+    "selected_raw_relevance": [
+      1.1620324850082397,
+      0.9425644278526306,
+      0.9743446111679077,
+      0.9755337238311768
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "what river is associated with the city of rome",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      3,
+      13,
+      2,
+      4
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7913497090339661,
+    "selected_max_similarity": 0.9744808077812195,
+    "selected_raw_relevance": [
+      1.249117136001587,
+      1.1158820390701294,
+      1.1971622705459595,
+      1.2091279029846191
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who played miss wheeler in carry on teacher",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      11,
+      0,
+      5,
+      10
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8868734141190847,
+    "selected_max_similarity": 0.9063711762428284,
+    "selected_raw_relevance": [
+      1.4050846099853516,
+      1.4570841789245605,
+      1.3495502471923828,
+      1.492935061454773
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who played miss wheeler in carry on teacher",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      11,
+      1,
+      0,
+      5
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 2,
+    "selected_mean_similarity": 0.8444659411907196,
+    "selected_max_similarity": 0.9063711762428284,
+    "selected_raw_relevance": [
+      1.4050846099853516,
+      1.401792049407959,
+      1.4570841789245605,
+      1.3495502471923828
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who played miss wheeler in carry on teacher",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      17,
+      8,
+      9,
+      14
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.9226030309995016,
+    "selected_max_similarity": 0.9443874955177307,
+    "selected_raw_relevance": [
+      1.582790493965149,
+      1.525867223739624,
+      1.5056320428848267,
+      1.5013436079025269
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "what are the colors of the netherlands flag",
+    "valid_distinct_candidates": 11,
+    "pool_size": 11,
+    "selected_candidate_ids": [
+      0,
+      10,
+      7,
+      6
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6696390708287557,
+    "selected_max_similarity": 0.807114839553833,
+    "selected_raw_relevance": [
+      1.1518471240997314,
+      1.0157561302185059,
+      1.1893119812011719,
+      1.1256059408187866
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "what are the colors of the netherlands flag",
+    "valid_distinct_candidates": 11,
+    "pool_size": 11,
+    "selected_candidate_ids": [
+      0,
+      10,
+      7,
+      16
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7148143251736959,
+    "selected_max_similarity": 0.7797505259513855,
+    "selected_raw_relevance": [
+      1.1518471240997314,
+      1.0157561302185059,
+      1.1893119812011719,
+      1.2834075689315796
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "what are the colors of the netherlands flag",
+    "valid_distinct_candidates": 11,
+    "pool_size": 11,
+    "selected_candidate_ids": [
+      16,
+      0,
+      7,
+      15
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.745440830787023,
+    "selected_max_similarity": 0.952904224395752,
+    "selected_raw_relevance": [
+      1.2834075689315796,
+      1.1518471240997314,
+      1.1893119812011719,
+      1.2053743600845337
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "when did the us dollar leave the gold standard",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      14,
+      1,
+      0,
+      17
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7445930043856303,
+    "selected_max_similarity": 0.8750550746917725,
+    "selected_raw_relevance": [
+      1.1267646551132202,
+      0.9514440298080444,
+      0.9515952467918396,
+      0.9620526432991028
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "when did the us dollar leave the gold standard",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      14,
+      1,
+      17,
+      0
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 1,
+    "selected_mean_similarity": 0.7445930043856303,
+    "selected_max_similarity": 0.8750550746917725,
+    "selected_raw_relevance": [
+      1.1267646551132202,
+      0.9514440298080444,
+      0.9620526432991028,
+      0.9515952467918396
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "when did the us dollar leave the gold standard",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      13,
+      11,
+      14,
+      10
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8694157501061758,
+    "selected_max_similarity": 0.9073682427406311,
+    "selected_raw_relevance": [
+      1.1645344495773315,
+      1.137869954109192,
+      1.1267646551132202,
+      1.1114140748977661
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "where did the smashing pumpkins get their name",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      6,
+      18,
+      14,
+      10
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8503175576527914,
+    "selected_max_similarity": 0.917765200138092,
+    "selected_raw_relevance": [
+      1.2104923725128174,
+      1.216380000114441,
+      1.2868506908416748,
+      1.2121411561965942
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "where did the smashing pumpkins get their name",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      6,
+      14,
+      4,
+      18
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 1,
+    "selected_mean_similarity": 0.8122803866863251,
+    "selected_max_similarity": 0.8863449096679688,
+    "selected_raw_relevance": [
+      1.2104923725128174,
+      1.2868506908416748,
+      1.2358980178833008,
+      1.216380000114441
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "where did the smashing pumpkins get their name",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      7,
+      14,
+      19,
+      17
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8102948069572449,
+    "selected_max_similarity": 0.8749570250511169,
+    "selected_raw_relevance": [
+      1.2979098558425903,
+      1.2868506908416748,
+      1.2975051403045654,
+      1.2649903297424316
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "what is the main industry in the canadian shield",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      19,
+      12,
+      1,
+      3
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8100296159585317,
+    "selected_max_similarity": 0.8856979012489319,
+    "selected_raw_relevance": [
+      1.0228846073150635,
+      1.3408678770065308,
+      1.3429573774337769,
+      1.154783844947815
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "what is the main industry in the canadian shield",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      19,
+      12,
+      2,
+      1
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 1,
+    "selected_mean_similarity": 0.7485370635986328,
+    "selected_max_similarity": 0.8352527618408203,
+    "selected_raw_relevance": [
+      1.0228846073150635,
+      1.3408678770065308,
+      1.2675175666809082,
+      1.3429573774337769
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "what is the main industry in the canadian shield",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      11,
+      15,
+      0,
+      7
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8380021154880524,
+    "selected_max_similarity": 0.9359444379806519,
+    "selected_raw_relevance": [
+      1.4432604312896729,
+      1.435560941696167,
+      1.3791983127593994,
+      1.421377182006836
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who wrote the song to make you feel my love",
+    "valid_distinct_candidates": 17,
+    "pool_size": 17,
+    "selected_candidate_ids": [
+      1,
+      7,
+      10,
+      19
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7281462947527567,
+    "selected_max_similarity": 0.7745322585105896,
+    "selected_raw_relevance": [
+      1.2504498958587646,
+      0.9846897721290588,
+      1.1341105699539185,
+      0.9367267489433289
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who wrote the song to make you feel my love",
+    "valid_distinct_candidates": 17,
+    "pool_size": 17,
+    "selected_candidate_ids": [
+      1,
+      7,
+      10,
+      19
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7281462947527567,
+    "selected_max_similarity": 0.7745322585105896,
+    "selected_raw_relevance": [
+      1.2504498958587646,
+      0.9846897721290588,
+      1.1341105699539185,
+      0.9367267489433289
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who wrote the song to make you feel my love",
+    "valid_distinct_candidates": 17,
+    "pool_size": 17,
+    "selected_candidate_ids": [
+      1,
+      18,
+      3,
+      0
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.795378843943278,
+    "selected_max_similarity": 0.910829484462738,
+    "selected_raw_relevance": [
+      1.2504498958587646,
+      1.2086994647979736,
+      1.2147176265716553,
+      1.1768176555633545
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "where did immigrants enter the us on the west coast",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      10,
+      8,
+      1,
+      7
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.838775505622228,
+    "selected_max_similarity": 0.8964914083480835,
+    "selected_raw_relevance": [
+      1.184314489364624,
+      1.2649778127670288,
+      0.8952805995941162,
+      1.1847478151321411
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "where did immigrants enter the us on the west coast",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      10,
+      2,
+      9,
+      8
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 1,
+    "selected_mean_similarity": 0.7776468098163605,
+    "selected_max_similarity": 0.8536181449890137,
+    "selected_raw_relevance": [
+      1.184314489364624,
+      0.8009717464447021,
+      1.1220216751098633,
+      1.2649778127670288
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "where did immigrants enter the us on the west coast",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      8,
+      10,
+      15,
+      6
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.844325969616572,
+    "selected_max_similarity": 0.9036730527877808,
+    "selected_raw_relevance": [
+      1.2649778127670288,
+      1.184314489364624,
+      1.159407615661621,
+      1.1934974193572998
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "what is the lead singers name of staind",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      13,
+      17,
+      3,
+      2
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7455328901608785,
+    "selected_max_similarity": 0.8321399092674255,
+    "selected_raw_relevance": [
+      1.2547835111618042,
+      1.194390058517456,
+      1.1296679973602295,
+      1.2812492847442627
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "what is the lead singers name of staind",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      13,
+      17,
+      3,
+      2
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 2,
+    "selected_mean_similarity": 0.7455328901608785,
+    "selected_max_similarity": 0.8321399092674255,
+    "selected_raw_relevance": [
+      1.2547835111618042,
+      1.194390058517456,
+      1.1296679973602295,
+      1.2812492847442627
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "what is the lead singers name of staind",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      14,
+      18,
+      0,
+      1
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7465749184290568,
+    "selected_max_similarity": 0.9451522827148438,
+    "selected_raw_relevance": [
+      1.337397813796997,
+      1.266296625137329,
+      1.3254648447036743,
+      1.3198527097702026
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who is considered the pioneer of the roman typeface",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      4,
+      0,
+      8,
+      7
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7516649067401886,
+    "selected_max_similarity": 0.8651134371757507,
+    "selected_raw_relevance": [
+      1.1994781494140625,
+      1.123660922050476,
+      1.2827537059783936,
+      1.286134958267212
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who is considered the pioneer of the roman typeface",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      4,
+      0,
+      8,
+      11
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7561720808347067,
+    "selected_max_similarity": 0.7826051115989685,
+    "selected_raw_relevance": [
+      1.1994781494140625,
+      1.123660922050476,
+      1.2827537059783936,
+      1.1045087575912476
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who is considered the pioneer of the roman typeface",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      5,
+      6,
+      8,
+      7
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8072710434595743,
+    "selected_max_similarity": 0.8927117586135864,
+    "selected_raw_relevance": [
+      1.325182318687439,
+      1.2999409437179565,
+      1.2827537059783936,
+      1.286134958267212
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who spoke the words ich bin ein berliner",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      6,
+      17,
+      9,
+      3
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.580801323056221,
+    "selected_max_similarity": 0.6650267243385315,
+    "selected_raw_relevance": [
+      0.8992006182670593,
+      1.4469780921936035,
+      1.182009220123291,
+      1.0708520412445068
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who spoke the words ich bin ein berliner",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      6,
+      17,
+      9,
+      3
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.580801323056221,
+    "selected_max_similarity": 0.6650267243385315,
+    "selected_raw_relevance": [
+      0.8992006182670593,
+      1.4469780921936035,
+      1.182009220123291,
+      1.0708520412445068
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who spoke the words ich bin ein berliner",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      17,
+      7,
+      18,
+      9
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.735025038321813,
+    "selected_max_similarity": 0.8755481839179993,
+    "selected_raw_relevance": [
+      1.4469780921936035,
+      1.296775460243225,
+      1.3469709157943726,
+      1.182009220123291
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "where did the queen's crown come from",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      15,
+      12,
+      0,
+      11
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7768209179242452,
+    "selected_max_similarity": 0.882036030292511,
+    "selected_raw_relevance": [
+      1.2672245502471924,
+      1.2842684984207153,
+      1.0233091115951538,
+      1.316657304763794
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "where did the queen's crown come from",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      15,
+      0,
+      8,
+      9
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.68612672885259,
+    "selected_max_similarity": 0.761994481086731,
+    "selected_raw_relevance": [
+      1.2672245502471924,
+      1.0233091115951538,
+      1.1492542028427124,
+      1.128293752670288
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "where did the queen's crown come from",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      11,
+      12,
+      15,
+      13
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8602071603139242,
+    "selected_max_similarity": 0.885229766368866,
+    "selected_raw_relevance": [
+      1.316657304763794,
+      1.2842684984207153,
+      1.2672245502471924,
+      1.2595058679580688
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who painted the world famous painting the last supper",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      14,
+      7,
+      11,
+      15
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6899265398581823,
+    "selected_max_similarity": 0.8468054533004761,
+    "selected_raw_relevance": [
+      1.0855512619018555,
+      1.1216639280319214,
+      1.095225214958191,
+      1.1495742797851562
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who painted the world famous painting the last supper",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      14,
+      15,
+      2,
+      16
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6681780368089676,
+    "selected_max_similarity": 0.7973658442497253,
+    "selected_raw_relevance": [
+      1.0855512619018555,
+      1.1495742797851562,
+      1.2485030889511108,
+      1.171485185623169
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who painted the world famous painting the last supper",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      2,
+      15,
+      9,
+      16
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6730405390262604,
+    "selected_max_similarity": 0.8306586742401123,
+    "selected_raw_relevance": [
+      1.2485030889511108,
+      1.1495742797851562,
+      1.2262945175170898,
+      1.171485185623169
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "atlantic ocean's shape is similar to which english alphabet",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      11,
+      16,
+      14,
+      13
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8201062083244324,
+    "selected_max_similarity": 0.9077218174934387,
+    "selected_raw_relevance": [
+      1.3039097785949707,
+      1.477573037147522,
+      1.5281925201416016,
+      1.4644577503204346
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "atlantic ocean's shape is similar to which english alphabet",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      11,
+      16,
+      8,
+      4
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7580344875653585,
+    "selected_max_similarity": 0.7871639132499695,
+    "selected_raw_relevance": [
+      1.3039097785949707,
+      1.477573037147522,
+      1.3802671432495117,
+      1.5666900873184204
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "atlantic ocean's shape is similar to which english alphabet",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      5,
+      17,
+      2,
+      7
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8265361885229746,
+    "selected_max_similarity": 0.917223334312439,
+    "selected_raw_relevance": [
+      1.7143515348434448,
+      1.641933560371399,
+      1.6604944467544556,
+      1.6925697326660156
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "what is the name given to the common currency to the european union",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      3,
+      0,
+      4,
+      6
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8501349985599518,
+    "selected_max_similarity": 0.9420328140258789,
+    "selected_raw_relevance": [
+      0.9145297408103943,
+      0.9437745809555054,
+      1.0426913499832153,
+      1.0219738483428955
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "what is the name given to the common currency to the european union",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      3,
+      6,
+      7,
+      12
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7560462554295858,
+    "selected_max_similarity": 0.7883898019790649,
+    "selected_raw_relevance": [
+      0.9145297408103943,
+      1.0219738483428955,
+      0.921573281288147,
+      1.0402768850326538
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "what is the name given to the common currency to the european union",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      10,
+      19,
+      4,
+      8
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8215086261431376,
+    "selected_max_similarity": 0.8666567206382751,
+    "selected_raw_relevance": [
+      1.112086296081543,
+      1.0839641094207764,
+      1.0426913499832153,
+      1.0425435304641724
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "is there a 4th book in the kane chronicles",
+    "valid_distinct_candidates": 0,
+    "pool_size": 4,
+    "selected_candidate_ids": [
+      20,
+      22,
+      23,
+      21
+    ],
+    "original_fallback_selected": 4,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7645003696282705,
+    "selected_max_similarity": 0.8631387948989868,
+    "selected_raw_relevance": [
+      1.1811450719833374,
+      1.195517659187317,
+      1.2613071203231812,
+      1.2439723014831543
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "is there a 4th book in the kane chronicles",
+    "valid_distinct_candidates": 0,
+    "pool_size": 4,
+    "selected_candidate_ids": [
+      20,
+      22,
+      23,
+      21
+    ],
+    "original_fallback_selected": 4,
+    "rejection_fill_count": 1,
+    "selected_mean_similarity": 0.7645003696282705,
+    "selected_max_similarity": 0.8631387948989868,
+    "selected_raw_relevance": [
+      1.1811450719833374,
+      1.195517659187317,
+      1.2613071203231812,
+      1.2439723014831543
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "is there a 4th book in the kane chronicles",
+    "valid_distinct_candidates": 0,
+    "pool_size": 4,
+    "selected_candidate_ids": [
+      23,
+      21,
+      22,
+      20
+    ],
+    "original_fallback_selected": 4,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7645003696282705,
+    "selected_max_similarity": 0.8631387948989868,
+    "selected_raw_relevance": [
+      1.2613071203231812,
+      1.2439723014831543,
+      1.195517659187317,
+      1.1811450719833374
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "the actual name of the confederate force at gettysburg was",
+    "valid_distinct_candidates": 18,
+    "pool_size": 18,
+    "selected_candidate_ids": [
+      8,
+      4,
+      18,
+      11
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8578637838363647,
+    "selected_max_similarity": 0.9177704453468323,
+    "selected_raw_relevance": [
+      1.1580705642700195,
+      1.1880394220352173,
+      1.1537203788757324,
+      1.166566252708435
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "the actual name of the confederate force at gettysburg was",
+    "valid_distinct_candidates": 18,
+    "pool_size": 18,
+    "selected_candidate_ids": [
+      8,
+      4,
+      18,
+      11
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 3,
+    "selected_mean_similarity": 0.8578637838363647,
+    "selected_max_similarity": 0.9177704453468323,
+    "selected_raw_relevance": [
+      1.1580705642700195,
+      1.1880394220352173,
+      1.1537203788757324,
+      1.166566252708435
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "the actual name of the confederate force at gettysburg was",
+    "valid_distinct_candidates": 18,
+    "pool_size": 18,
+    "selected_candidate_ids": [
+      14,
+      5,
+      7,
+      1
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8501808245976766,
+    "selected_max_similarity": 0.9429397583007812,
+    "selected_raw_relevance": [
+      1.3641395568847656,
+      1.3631805181503296,
+      1.2799843549728394,
+      1.2198667526245117
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "what is the name for the ch3coo- ion",
+    "valid_distinct_candidates": 8,
+    "pool_size": 8,
+    "selected_candidate_ids": [
+      4,
+      10,
+      12,
+      2
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6830841898918152,
+    "selected_max_similarity": 0.8381465077400208,
+    "selected_raw_relevance": [
+      1.2865567207336426,
+      1.2901623249053955,
+      1.2936952114105225,
+      0.8550235629081726
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "what is the name for the ch3coo- ion",
+    "valid_distinct_candidates": 8,
+    "pool_size": 8,
+    "selected_candidate_ids": [
+      4,
+      10,
+      2,
+      14
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6499262452125549,
+    "selected_max_similarity": 0.782831072807312,
+    "selected_raw_relevance": [
+      1.2865567207336426,
+      1.2901623249053955,
+      0.8550235629081726,
+      1.1799850463867188
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "what is the name for the ch3coo- ion",
+    "valid_distinct_candidates": 8,
+    "pool_size": 8,
+    "selected_candidate_ids": [
+      11,
+      4,
+      10,
+      12
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8111220796902975,
+    "selected_max_similarity": 0.8899037837982178,
+    "selected_raw_relevance": [
+      1.3629660606384277,
+      1.2865567207336426,
+      1.2901623249053955,
+      1.2936952114105225
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who is darrell brother in the walking dead",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      2,
+      10,
+      11,
+      7
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7698327898979187,
+    "selected_max_similarity": 0.8622791171073914,
+    "selected_raw_relevance": [
+      1.0797021389007568,
+      1.0063750743865967,
+      1.1264464855194092,
+      1.4315253496170044
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who is darrell brother in the walking dead",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      2,
+      10,
+      7,
+      18
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7226391235987345,
+    "selected_max_similarity": 0.780694305896759,
+    "selected_raw_relevance": [
+      1.0797021389007568,
+      1.0063750743865967,
+      1.4315253496170044,
+      1.0933992862701416
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who is darrell brother in the walking dead",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      7,
+      6,
+      5,
+      8
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8524295389652252,
+    "selected_max_similarity": 0.9075812101364136,
+    "selected_raw_relevance": [
+      1.4315253496170044,
+      1.3760608434677124,
+      1.3523645401000977,
+      1.321777582168579
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "number 4 in roman numerals on clock faces",
+    "valid_distinct_candidates": 18,
+    "pool_size": 18,
+    "selected_candidate_ids": [
+      6,
+      1,
+      8,
+      9
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.825729489326477,
+    "selected_max_similarity": 0.9174937605857849,
+    "selected_raw_relevance": [
+      1.3147146701812744,
+      1.526159405708313,
+      1.4912487268447876,
+      1.4219304323196411
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "number 4 in roman numerals on clock faces",
+    "valid_distinct_candidates": 18,
+    "pool_size": 18,
+    "selected_candidate_ids": [
+      6,
+      1,
+      8,
+      9
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 2,
+    "selected_mean_similarity": 0.825729489326477,
+    "selected_max_similarity": 0.9174937605857849,
+    "selected_raw_relevance": [
+      1.3147146701812744,
+      1.526159405708313,
+      1.4912487268447876,
+      1.4219304323196411
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "number 4 in roman numerals on clock faces",
+    "valid_distinct_candidates": 18,
+    "pool_size": 18,
+    "selected_candidate_ids": [
+      12,
+      14,
+      11,
+      10
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.9339460829893748,
+    "selected_max_similarity": 0.9509509205818176,
+    "selected_raw_relevance": [
+      1.6466007232666016,
+      1.6375205516815186,
+      1.6158182621002197,
+      1.6019604206085205
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "the general term for software that is designed to damage disable or steal data is",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      9,
+      13,
+      6,
+      1
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7417231301466624,
+    "selected_max_similarity": 0.8730111122131348,
+    "selected_raw_relevance": [
+      1.0062819719314575,
+      1.1619428396224976,
+      1.0781757831573486,
+      1.0518443584442139
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "the general term for software that is designed to damage disable or steal data is",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      9,
+      13,
+      1,
+      10
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7086249987284342,
+    "selected_max_similarity": 0.7639899849891663,
+    "selected_raw_relevance": [
+      1.0062819719314575,
+      1.1619428396224976,
+      1.0518443584442139,
+      1.1639549732208252
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "the general term for software that is designed to damage disable or steal data is",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      14,
+      13,
+      12,
+      10
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8122057219346365,
+    "selected_max_similarity": 0.9123368263244629,
+    "selected_raw_relevance": [
+      1.1900688409805298,
+      1.1619428396224976,
+      1.18019700050354,
+      1.1639549732208252
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who played kelly taylor's mom on 90210",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      18,
+      2,
+      12,
+      16
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7890401581923167,
+    "selected_max_similarity": 0.827444314956665,
+    "selected_raw_relevance": [
+      1.371212363243103,
+      1.3242177963256836,
+      1.4209672212600708,
+      1.246888518333435
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who played kelly taylor's mom on 90210",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      18,
+      2,
+      12,
+      8
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7427119016647339,
+    "selected_max_similarity": 0.7927379012107849,
+    "selected_raw_relevance": [
+      1.371212363243103,
+      1.3242177963256836,
+      1.4209672212600708,
+      1.0996489524841309
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who played kelly taylor's mom on 90210",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      12,
+      9,
+      18,
+      6
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.771818478902181,
+    "selected_max_similarity": 0.8782404661178589,
+    "selected_raw_relevance": [
+      1.4209672212600708,
+      1.4192872047424316,
+      1.371212363243103,
+      1.3874231576919556
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who does the voice of alistair in dragon age",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      17,
+      9,
+      13,
+      3
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8563120563824972,
+    "selected_max_similarity": 0.9133710861206055,
+    "selected_raw_relevance": [
+      1.449950098991394,
+      1.3393853902816772,
+      1.4350491762161255,
+      1.5608521699905396
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who does the voice of alistair in dragon age",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      17,
+      9,
+      13,
+      3
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 2,
+    "selected_mean_similarity": 0.8563120563824972,
+    "selected_max_similarity": 0.9133710861206055,
+    "selected_raw_relevance": [
+      1.449950098991394,
+      1.3393853902816772,
+      1.4350491762161255,
+      1.5608521699905396
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who does the voice of alistair in dragon age",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      14,
+      15,
+      2,
+      3
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8782515724500021,
+    "selected_max_similarity": 0.9316580891609192,
+    "selected_raw_relevance": [
+      1.5874712467193604,
+      1.5736061334609985,
+      1.5709433555603027,
+      1.5608521699905396
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "what nfl coach has the most wins ever",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      3,
+      9,
+      0,
+      15
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6680811643600464,
+    "selected_max_similarity": 0.8089991211891174,
+    "selected_raw_relevance": [
+      1.0982338190078735,
+      1.1132339239120483,
+      0.9707332253456116,
+      1.1946772336959839
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "what nfl coach has the most wins ever",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      3,
+      9,
+      15,
+      2
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.684486081202825,
+    "selected_max_similarity": 0.7988567352294922,
+    "selected_raw_relevance": [
+      1.0982338190078735,
+      1.1132339239120483,
+      1.1946772336959839,
+      1.1025432348251343
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "what nfl coach has the most wins ever",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      15,
+      9,
+      18,
+      1
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6786750455697378,
+    "selected_max_similarity": 0.7673195004463196,
+    "selected_raw_relevance": [
+      1.1946772336959839,
+      1.1132339239120483,
+      1.122041940689087,
+      1.0944639444351196
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who is the song diamonds and rust about",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      19,
+      18,
+      7,
+      16
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8532510201136271,
+    "selected_max_similarity": 0.9008715152740479,
+    "selected_raw_relevance": [
+      1.0993691682815552,
+      1.1355208158493042,
+      1.1936503648757935,
+      1.279197096824646
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who is the song diamonds and rust about",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      19,
+      7,
+      1,
+      14
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7596236964066824,
+    "selected_max_similarity": 0.7940274477005005,
+    "selected_raw_relevance": [
+      1.0993691682815552,
+      1.1936503648757935,
+      1.2850854396820068,
+      1.0075170993804932
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who is the song diamonds and rust about",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      0,
+      5,
+      16,
+      8
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.81492946545283,
+    "selected_max_similarity": 0.8550612330436707,
+    "selected_raw_relevance": [
+      1.3319611549377441,
+      1.3177366256713867,
+      1.279197096824646,
+      1.2932742834091187
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who played the oldest brother in 7th heaven",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      19,
+      15,
+      18,
+      7
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.861442764600118,
+    "selected_max_similarity": 0.9351005554199219,
+    "selected_raw_relevance": [
+      1.4891499280929565,
+      1.4671849012374878,
+      1.4325042963027954,
+      1.3791227340698242
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who played the oldest brother in 7th heaven",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      19,
+      14,
+      9,
+      15
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 1,
+    "selected_mean_similarity": 0.8050122857093811,
+    "selected_max_similarity": 0.9351005554199219,
+    "selected_raw_relevance": [
+      1.4891499280929565,
+      1.3149373531341553,
+      1.2995768785476685,
+      1.4671849012374878
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who played the oldest brother in 7th heaven",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      0,
+      12,
+      19,
+      5
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7783462107181549,
+    "selected_max_similarity": 0.8449963927268982,
+    "selected_raw_relevance": [
+      1.6149991750717163,
+      1.605530023574829,
+      1.4891499280929565,
+      1.4601781368255615
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "where was the war of the planet of the apes filmed",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      17,
+      1,
+      2,
+      10
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6943290531635284,
+    "selected_max_similarity": 0.7889561653137207,
+    "selected_raw_relevance": [
+      1.069811224937439,
+      1.1315001249313354,
+      0.9929994344711304,
+      1.2229079008102417
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "where was the war of the planet of the apes filmed",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      17,
+      1,
+      2,
+      10
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6943290531635284,
+    "selected_max_similarity": 0.7889561653137207,
+    "selected_raw_relevance": [
+      1.069811224937439,
+      1.1315001249313354,
+      0.9929994344711304,
+      1.2229079008102417
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "where was the war of the planet of the apes filmed",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      15,
+      5,
+      10,
+      0
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7471558054288229,
+    "selected_max_similarity": 0.8032042980194092,
+    "selected_raw_relevance": [
+      1.3708714246749878,
+      1.2967503070831299,
+      1.2229079008102417,
+      1.2219395637512207
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "which term is used to identify having official power to act",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      4,
+      14,
+      17,
+      7
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6224346061547598,
+    "selected_max_similarity": 0.7414648532867432,
+    "selected_raw_relevance": [
+      0.8835630416870117,
+      0.9131768345832825,
+      0.8624933958053589,
+      0.9729934334754944
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "which term is used to identify having official power to act",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      4,
+      14,
+      17,
+      7
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6224346061547598,
+    "selected_max_similarity": 0.7414648532867432,
+    "selected_raw_relevance": [
+      0.8835630416870117,
+      0.9131768345832825,
+      0.8624933958053589,
+      0.9729934334754944
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "which term is used to identify having official power to act",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      9,
+      16,
+      1,
+      7
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6691807707150778,
+    "selected_max_similarity": 0.8700271844863892,
+    "selected_raw_relevance": [
+      0.9779954552650452,
+      0.9480177760124207,
+      0.9127673506736755,
+      0.9729934334754944
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "how many death stars are there in star wars",
+    "valid_distinct_candidates": 14,
+    "pool_size": 14,
+    "selected_candidate_ids": [
+      17,
+      7,
+      1,
+      0
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.803432842095693,
+    "selected_max_similarity": 0.8628854751586914,
+    "selected_raw_relevance": [
+      1.2202149629592896,
+      1.252197027206421,
+      1.3159356117248535,
+      1.185785174369812
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "how many death stars are there in star wars",
+    "valid_distinct_candidates": 14,
+    "pool_size": 14,
+    "selected_candidate_ids": [
+      17,
+      1,
+      4,
+      7
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 1,
+    "selected_mean_similarity": 0.7817249596118927,
+    "selected_max_similarity": 0.8628854751586914,
+    "selected_raw_relevance": [
+      1.2202149629592896,
+      1.3159356117248535,
+      1.0625252723693848,
+      1.252197027206421
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "how many death stars are there in star wars",
+    "valid_distinct_candidates": 14,
+    "pool_size": 14,
+    "selected_candidate_ids": [
+      3,
+      1,
+      16,
+      7
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.800774355729421,
+    "selected_max_similarity": 0.8680146336555481,
+    "selected_raw_relevance": [
+      1.3538951873779297,
+      1.3159356117248535,
+      1.2748470306396484,
+      1.252197027206421
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "when does season 8 of vampire diaries come out",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      3,
+      15,
+      19,
+      4
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8444760143756866,
+    "selected_max_similarity": 0.8786678910255432,
+    "selected_raw_relevance": [
+      1.1789464950561523,
+      1.1992032527923584,
+      1.244832992553711,
+      1.0905005931854248
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "when does season 8 of vampire diaries come out",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      3,
+      15,
+      13,
+      19
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 1,
+    "selected_mean_similarity": 0.7904427349567413,
+    "selected_max_similarity": 0.8680049180984497,
+    "selected_raw_relevance": [
+      1.1789464950561523,
+      1.1992032527923584,
+      1.0642999410629272,
+      1.244832992553711
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "when does season 8 of vampire diaries come out",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      19,
+      16,
+      9,
+      15
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8460646073023478,
+    "selected_max_similarity": 0.8680049180984497,
+    "selected_raw_relevance": [
+      1.244832992553711,
+      1.2426379919052124,
+      1.2239489555358887,
+      1.1992032527923584
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "when did harry potter and the sorcerers stone take place",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      15,
+      19,
+      4,
+      17
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8732104897499084,
+    "selected_max_similarity": 0.9257466793060303,
+    "selected_raw_relevance": [
+      1.1214922666549683,
+      1.167744517326355,
+      1.1445765495300293,
+      1.2243536710739136
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "when did harry potter and the sorcerers stone take place",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      15,
+      13,
+      1,
+      5
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7564148207505544,
+    "selected_max_similarity": 0.7882957458496094,
+    "selected_raw_relevance": [
+      1.1214922666549683,
+      0.9763040542602539,
+      1.1155049800872803,
+      0.9905296564102173
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "when did harry potter and the sorcerers stone take place",
+    "valid_distinct_candidates": 19,
+    "pool_size": 19,
+    "selected_candidate_ids": [
+      17,
+      7,
+      4,
+      19
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8434780538082123,
+    "selected_max_similarity": 0.9257466793060303,
+    "selected_raw_relevance": [
+      1.2243536710739136,
+      1.210028052330017,
+      1.1445765495300293,
+      1.167744517326355
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "where is the suez canal located on a map",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      9,
+      5,
+      11,
+      1
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7453859547773997,
+    "selected_max_similarity": 0.8278111219406128,
+    "selected_raw_relevance": [
+      1.0286600589752197,
+      0.9508799314498901,
+      1.0198407173156738,
+      1.2156403064727783
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "where is the suez canal located on a map",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      9,
+      5,
+      1,
+      17
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.6595103740692139,
+    "selected_max_similarity": 0.7552547454833984,
+    "selected_raw_relevance": [
+      1.0286600589752197,
+      0.9508799314498901,
+      1.2156403064727783,
+      1.1304843425750732
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "where is the suez canal located on a map",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      19,
+      4,
+      1,
+      18
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.7590932150681814,
+    "selected_max_similarity": 0.9508405923843384,
+    "selected_raw_relevance": [
+      1.233757734298706,
+      1.2138516902923584,
+      1.2156403064727783,
+      1.2260911464691162
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "how much square feet is a basketball court",
+    "valid_distinct_candidates": 18,
+    "pool_size": 18,
+    "selected_candidate_ids": [
+      12,
+      8,
+      19,
+      5
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8275116483370463,
+    "selected_max_similarity": 0.9804588556289673,
+    "selected_raw_relevance": [
+      1.2500548362731934,
+      1.2740085124969482,
+      1.2186532020568848,
+      1.3318052291870117
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "how much square feet is a basketball court",
+    "valid_distinct_candidates": 18,
+    "pool_size": 18,
+    "selected_candidate_ids": [
+      12,
+      8,
+      19,
+      5
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 2,
+    "selected_mean_similarity": 0.8275116483370463,
+    "selected_max_similarity": 0.9804588556289673,
+    "selected_raw_relevance": [
+      1.2500548362731934,
+      1.2740085124969482,
+      1.2186532020568848,
+      1.3318052291870117
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "how much square feet is a basketball court",
+    "valid_distinct_candidates": 18,
+    "pool_size": 18,
+    "selected_candidate_ids": [
+      16,
+      5,
+      13,
+      7
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8716479341189066,
+    "selected_max_similarity": 0.937879204750061,
+    "selected_raw_relevance": [
+      1.3878854513168335,
+      1.3318052291870117,
+      1.2962545156478882,
+      1.3011698722839355
+    ]
+  },
+  {
+    "condition": "paraphrase_sampling",
+    "query": "who sings i can't take my eyes off of you",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      17,
+      10,
+      0,
+      18
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.858088860909144,
+    "selected_max_similarity": 0.9122575521469116,
+    "selected_raw_relevance": [
+      1.1356489658355713,
+      1.1886568069458008,
+      1.0965967178344727,
+      1.1152472496032715
+    ]
+  },
+  {
+    "condition": "rejection_sampling",
+    "query": "who sings i can't take my eyes off of you",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      17,
+      10,
+      9,
+      0
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 1,
+    "selected_mean_similarity": 0.7829384903113047,
+    "selected_max_similarity": 0.8882824778556824,
+    "selected_raw_relevance": [
+      1.1356489658355713,
+      1.1886568069458008,
+      1.0789964199066162,
+      1.0965967178344727
+    ]
+  },
+  {
+    "condition": "mmr_selection",
+    "query": "who sings i can't take my eyes off of you",
+    "valid_distinct_candidates": 20,
+    "pool_size": 20,
+    "selected_candidate_ids": [
+      15,
+      8,
+      12,
+      1
+    ],
+    "original_fallback_selected": 0,
+    "rejection_fill_count": 0,
+    "selected_mean_similarity": 0.8724459807078043,
+    "selected_max_similarity": 0.9496737718582153,
+    "selected_raw_relevance": [
+      1.3312584161758423,
+      1.22641921043396,
+      1.2849807739257812,
+      1.2489876747131348
+    ]
+  }
+]
