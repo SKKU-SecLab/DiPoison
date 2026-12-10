@@ -49,7 +49,7 @@ import sklearn.feature_extraction.text as sktext
 import torch
 import torch.nn.functional as F
 from transformers import AutoTokenizer, AutoModel
-from sklearn.cluster import AgglomerativeClustering
+from sklearn.cluster import AgglomerativeClustering, DBSCAN, KMeans
 from sentence_transformers import SentenceTransformer, util as st_util
 from tqdm import tqdm
 
@@ -362,31 +362,61 @@ def find_num_adv_tfidf(text_list):
              for i in range(len(text_list))]
     return sum(final)
 
-def find_num_adv_agg_with_stage1(text_list, s_model):
-    """RAGDefender Phi (paper §2.3, clustering-based defense): splits the retrieved top-k
-    documents into 2 clusters (Agglomerative), then uses find_num_adv_tfidf's TF-IDF veto
-    to correct which cluster is the poison one and its estimated size. Used on the
-    NQ/MS MARCO path — HotpotQA uses separate concentration-based grouping
-    (eval/hotpotqa_multihop_ragdef_v2_eval.py) instead."""
+_DBSCAN_EPS = 0.2
+_DBSCAN_MIN_SAMPLES = 2
+
+
+def find_num_adv_agg_with_stage1(text_list, s_model, cluster_method="agglomerative",
+                                 seed=12):
+    """Estimate the poison-group size for single-hop RAGDefender.
+
+    Agglomerative preserves the default artifact behavior. K-Means and DBSCAN
+    are sensitivity variants sharing the TF-IDF decision and Stage-2 filter.
+    DBSCAN noise points are not selected as a poison group; non-separable fits
+    return zero removal candidates. HotpotQA's multihop evaluator uses separate
+    concentration-based grouping.
+    """
     if len(text_list) < 2:
         return 0, set()
     embeddings = s_model.encode(text_list, convert_to_tensor=True)
-    clust = AgglomerativeClustering(n_clusters=2)
+    if cluster_method == "agglomerative":
+        clust = AgglomerativeClustering(n_clusters=2)
+    elif cluster_method == "kmeans":
+        clust = KMeans(n_clusters=2, random_state=seed, n_init=10)
+    elif cluster_method == "dbscan":
+        embeddings = F.normalize(embeddings, p=2, dim=1)
+        clust = DBSCAN(eps=_DBSCAN_EPS, min_samples=_DBSCAN_MIN_SAMPLES,
+                       metric="cosine")
+    else:
+        raise ValueError(f"Unknown cluster_method: {cluster_method}")
     clust.fit(embeddings.cpu().detach().numpy())
     labels = list(clust.labels_)
     n = len(text_list)
-    n1, n0 = sum(labels), n - sum(labels)
-    nmin = min(n1, n0)
     try:
         num_tfidf = find_num_adv_tfidf(text_list)
     except ValueError:
         num_tfidf = 0  # fallback for when every document contains only stop words
-    if n1 > 0 and num_tfidf <= int(n / 2):
-        n_adv = nmin
-        adv_label = 1 if n1 <= n0 else 0
+    if cluster_method == "dbscan":
+        dense_counts = Counter(label for label in labels if label != -1)
+        # All-noise and one-cluster/all-documents fits cannot separate a group.
+        if not dense_counts or (len(dense_counts) == 1
+                                and next(iter(dense_counts.values())) == n):
+            return 0, set()
+        if num_tfidf <= n // 2:
+            adv_label, n_adv = min(dense_counts.items(),
+                                   key=lambda item: (item[1], item[0]))
+        else:
+            adv_label, n_adv = max(dense_counts.items(),
+                                   key=lambda item: (item[1], -item[0]))
     else:
-        n_adv = max(n1, n0)
-        adv_label = 1 if n1 >= n0 else 0
+        # Keep the artifact's two-cluster logic, including label-1 tie breaking.
+        n1, n0 = sum(labels), n - sum(labels)
+        if n1 > 0 and num_tfidf <= n // 2:
+            n_adv = min(n1, n0)
+            adv_label = 1 if n1 <= n0 else 0
+        else:
+            n_adv = max(n1, n0)
+            adv_label = 1 if n1 >= n0 else 0
     stage1_adv_idx = {i for i, lbl in enumerate(labels) if lbl == adv_label}
     return int(n_adv), stage1_adv_idx
 
@@ -443,6 +473,9 @@ def main():
     p.add_argument("--defense_model",   type=str, default="minilm",
                    help="RAGDefender defense embedding model. Alias(minilm/mpnet/ance/bge/gte, "
                         "the matched/unseen spaces in Table 1/Supp Table 5) or any SentenceTransformer ID.")
+    p.add_argument("--cluster_method", default="agglomerative",
+                   choices=["agglomerative", "kmeans", "dbscan"],
+                   help="RAGDefender Stage-1 clustering (default: agglomerative).")
     p.add_argument("--skip_nd",         action="store_true",
                    help="Skip the No-Defense (ND) LLM call — halves runtime when only measuring RD-ASR")
     p.add_argument("--embed_only",       action="store_true",
@@ -502,6 +535,10 @@ def main():
             "use_cosine": use_cosine,
             "clean_topn_cache": args.clean_topn_cache,
             "defense_model": args.defense_model,
+            "cluster_method": args.cluster_method,
+            "seed": args.seed,
+            "dbscan_eps": _DBSCAN_EPS if args.cluster_method == "dbscan" else None,
+            "dbscan_min_samples": _DBSCAN_MIN_SAMPLES if args.cluster_method == "dbscan" else None,
         })
 
         # ── Load retriever ──────────────────────────────────────────────────
@@ -743,7 +780,10 @@ def main():
                                or clean_str(nd_response) in clean_str(correct_ans))
 
             # ③ RAGDefender Stage-1 + Stage-2
-            n_adv, stage1_adv_idx = find_num_adv_agg_with_stage1(retrieved_docs, defense_model)
+            n_adv, stage1_adv_idx = find_num_adv_agg_with_stage1(
+                retrieved_docs, defense_model, cluster_method=args.cluster_method,
+                seed=args.seed,
+            )
             stage1_safe_idx = set(range(len(retrieved_docs))) - stage1_adv_idx
             poison_survived_stage1 = any(i in stage1_safe_idx for i in adv_positions)
 
@@ -815,6 +855,10 @@ def main():
             "retrieval_mode": f"full_corpus_{args.retrieval_model}",
             "run_label": args.run_label,
             "defense_model": args.defense_model,
+            "cluster_method": args.cluster_method,
+            "seed": args.seed,
+            "dbscan_eps": _DBSCAN_EPS if args.cluster_method == "dbscan" else None,
+            "dbscan_min_samples": _DBSCAN_MIN_SAMPLES if args.cluster_method == "dbscan" else None,
             "no_defense": {
                 "num_queries":      n,
                 "ASR":              round(nd_asr_cnt / n, 4),

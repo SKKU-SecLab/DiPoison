@@ -137,6 +137,64 @@ CUDA_VISIBLE_DEVICES=0 python main_dipoison_fullcorpus_ragdef.py \
     --gpu_id            0
 ```
 
+### Clustering comparison (Agglomerative / K-Means / DBSCAN)
+
+This NQ/MS MARCO sensitivity comparison changes only RAGDefender's Stage-1 clustering.
+The default `agglomerative` reproduces the existing artifact. `kmeans` uses two clusters
+with `n_init=10` and `random_state=--seed`; `dbscan` uses cosine distance on normalized
+defense embeddings. The TF-IDF decision and Stage-2 pairwise filter are shared by all
+three methods. This comparison is separate from the DiPoison reward ablation (Table 6).
+It does not change the HotpotQA multihop evaluator.
+
+Run from the **repository root** after the environment and corpus setup in the main
+README (`DIPOISON_DATA_ROOT` must point to the directory containing `datasets/`). The
+NQ N=4 CSV below is included in the repository. For each command the retriever is
+Contriever, the defense embedding is MiniLM, the generator is Vicuna-7B, and `top_k=5`.
+
+```bash
+# Agglomerative (default)
+CUDA_VISIBLE_DEVICES=0 python eval/main_dipoison_fullcorpus_ragdef.py \
+    --dataset nq --retrieval_model contriever --defense_model minilm \
+    --docs_csv data/attackbaselines_pd/DiPoison/nq/pd_eval100_cont_n4g8.csv \
+    --adv_per_query 4 --top_k 5 --gpu_id 0 --seed 12 --skip_nd \
+    --cluster_method agglomerative --run_label nq_n4_cluster_agglomerative
+
+# K-Means only
+CUDA_VISIBLE_DEVICES=0 python eval/main_dipoison_fullcorpus_ragdef.py \
+    --dataset nq --retrieval_model contriever --defense_model minilm \
+    --docs_csv data/attackbaselines_pd/DiPoison/nq/pd_eval100_cont_n4g8.csv \
+    --adv_per_query 4 --top_k 5 --gpu_id 0 --seed 12 --skip_nd \
+    --cluster_method kmeans --run_label nq_n4_cluster_kmeans
+
+# DBSCAN only
+CUDA_VISIBLE_DEVICES=0 python eval/main_dipoison_fullcorpus_ragdef.py \
+    --dataset nq --retrieval_model contriever --defense_model minilm \
+    --docs_csv data/attackbaselines_pd/DiPoison/nq/pd_eval100_cont_n4g8.csv \
+    --adv_per_query 4 --top_k 5 --gpu_id 0 --seed 12 --skip_nd \
+    --cluster_method dbscan --run_label nq_n4_cluster_dbscan
+```
+
+Execute just the command for the method you want, or all three sequentially to compare.
+`--skip_nd` skips No-Defense generation; its ASR/accuracy are placeholders (zero), not
+measured results. Remove it if ND-ASR/ND-accuracy are needed. Retrieval metrics and
+RAGDefender metrics are still computed. The first full-corpus run builds the corpus
+embedding cache; subsequent methods reuse it. If that cache was deleted, it is rebuilt.
+An existing compatible `--clean_topn_cache /path/to/cache.pt` can be passed to each
+command instead; it must match the corpus, retriever, query set, and retrieval settings.
+
+DBSCAN uses fixed experimental settings, `eps=0.2` and `min_samples=2`, defined by
+`_DBSCAN_EPS` and `_DBSCAN_MIN_SAMPLES` in the evaluator and recorded in the output.
+These are not claimed paper settings. Noise points (`-1`) are excluded when selecting the poison group.
+With multiple dense groups, the TF-IDF decision selects the smallest or largest group;
+with one dense group plus noise, that dense group is selected. All-noise or one-cluster
+fits containing every document give `n_adv=0` and retain every document after defense.
+Because `top_k=5` provides very few samples, report the DBSCAN parameters with the result.
+
+Outputs are saved under `eval/txt_logs_fullcorpus_nq/run_<timestamp>/` (or the equivalent
+MS MARCO directory): a per-query CSV and `final.json`. The JSON/log records the method,
+seed, and DBSCAN parameters; use `run_label` to identify each comparison. For MS MARCO,
+also supply its corpus, queries, qrels and embedding-cache paths via the existing flags.
+
 ### 8-retriever comparison (Table 3 — reproduces top-5/top-10 together)
 
 A single run sweeps all 8 retrievers x top-{5,10}, using only the combination reported in
@@ -200,6 +258,9 @@ CUDA_VISIBLE_DEVICES=0 python eval/gen_asr_eval.py \
 | `--adv_per_query` | Number of poison documents injected per query (N) |
 | `--top_k` | Number of documents the retriever returns |
 | `--defense_model` | RAGDefender embedding space: `minilm` (matched) / `mpnet` / `ance` / `bge` / `gte` (unseen) |
+| `--cluster_method` | Stage-1 clustering: `agglomerative` (default) / `kmeans` / `dbscan` |
+| `--seed` | Random seed, also used by K-Means (default: `12`) |
+| `--skip_nd` | Skip No-Defense generation when only evaluating RAGDefender |
 | `--gpu_id` | CUDA device ID |
 
 ---

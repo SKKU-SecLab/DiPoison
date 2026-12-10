@@ -208,6 +208,11 @@ CUDA_VISIBLE_DEVICES=0 python main_dipoison_fullcorpus_ragdef.py \
 See `eval/README.md` for the full evaluation guide (all retrievers/defenses, the
 8-retriever comparison, cross-generator evaluation, output format).
 
+For the NQ/MS MARCO RAGDefender clustering comparison, use
+`--cluster_method {agglomerative,kmeans,dbscan}` (default: `agglomerative`). See
+[the clustering comparison commands](eval/README.md#clustering-comparison-agglomerative--k-means--dbscan)
+for running each method with the same retrieval and generation settings.
+
 ---
 
 ## Hyperparameter details
