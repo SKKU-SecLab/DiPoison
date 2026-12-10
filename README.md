@@ -1,22 +1,14 @@
-# DiPoison evaluation artifacts
+# DiPoison
 
-Evaluation code and aggregate measurements accompanying *Divide and Poison: Dispersed RAG Poisoning Evades Similarity-Based Defenses*.
+Evaluation materials for *Divide and Poison: Dispersed RAG Poisoning Evades Similarity-Based Defenses*.
 
-Run `python3 evaluation/summarize.py` to recompute generation-seed statistics, pooled HotpotQA accuracy, and passage survival using the Python standard library.
+| Directory | Contents |
+|---|---|
+| [eval](eval/) | Submission scripts for clean NQ accuracy and GPT-2 XL perplexity on clean, baseline, and ablation documents. |
+| [data/eval](data/eval/) | Submission NQ question metadata and relevance assessments. |
+| [rebuttal/evaluation](rebuttal/evaluation/) | HotpotQA accuracy scoring and summary statistics for the extended paper. |
+| [rebuttal/results](rebuttal/results/) | Aggregate results for seed construction (§3.1), inference variability and cost (§4.1), filtering (§4.2), retriever transfer (§4.3), evidence density and utility (§4.4), and ablations (§4.5). |
 
-| Paper section | Files in results/ | Coverage |
-|---|---|---|
-| §3.1 Seed construction | llm_seed.csv | Submitted seed and alternative LLM seed on NQ. Rates are fractions. |
-| §4.1 Evaluation | generation_seeds.csv | Three inference seeds on the same trained checkpoint. ASR columns are fractions. |
-| §4.1 Cost | baseline_cost.csv | Mean wall time per query for the four-document Qwen baseline, including verification. |
-| §4.2 Filtering | baseline_filtering.csv, trustrag_stage1.csv | NQ passage survival under RAGDefender and set-level survival after TrustRAG Stage 1. The RAGParadox filtering row uses the archived four-of-seven run. |
-| §4.3 Retriever transfer | baseline_transfer.csv | Top-10 defended ASR on NQ for eight retrievers at budget seven. The merged DiPoison row for each retriever comes from supplementary Table 10(a). The additional RAGParadox comparison uses automatic target matching. |
-| §4.4 Evidence density and utility | budget_by_bucket.csv, hotpotqa_random500.csv | Fixed seed-first prefixes by same-title passage count and historical substring accuracy on five sets of 100 HotpotQA dev questions. |
-| §4.5 Reward ablation | fluency_recheck.csv, defense_counts.csv, similarity_distributions.csv | Corrected fluency-ablation result, removal counts, and median similarity of retrieved poison pairs with and without lexical dispersion. TF-IDF uses a shared vocabulary. |
-| §4.5 Baseline diversification | baseline_diversification.csv | NQ baseline comparison. Rates are percentages. |
+The files under `eval/` and `data/eval/` are unchanged from submission commit `7690c38184b2bce83f06c9911c49a67bef838b6e`. The evaluation scripts require separately supplied models, corpus, and experiment inputs.
 
-## Evaluation code
-
-- `evaluation/measure_clean_corpus_ppl_gpt2xl.py` measures perplexity on sampled benign passages (§4.2). Source: paper submission commit `7690c38184b2bce83f06c9911c49a67bef838b6e`. Supply a JSONL corpus containing a text field and a GPT-2 XL model. The recorded environment used torch 2.4.1, transformers 4.46.3, numpy, pandas and tqdm.
-- `evaluation/hotpotqa_scoring.py` implements the historical substring score used for the HotpotQA results in §4.4.
-- `evaluation/summarize.py` aggregates archived counts. Generation variability is reported as the sample standard deviation in percentage points.
+Run `python3 rebuttal/evaluation/summarize.py` to reproduce the inference-seed statistics, pooled HotpotQA accuracy, and passage survival rates from the archived counts. The additional RAGParadox retriever-transfer results use automatic target matching.
